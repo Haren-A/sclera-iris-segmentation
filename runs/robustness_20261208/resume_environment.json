@@ -1,0 +1,27 @@
+{
+  "observed_utc": "2026-12-08T06:21:57.630344+00:00",
+  "scope": "Source/environment observed during the resumed run; not proof of historical source provenance for the four recovered epochs.",
+  "python": "3.12.4",
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "numpy": "2.2.6",
+    "opencv-python-headless": "5.1.0.95",
+    "segmentation-models-pytorch": "0.6.0",
+    "kornia": "0.9.2"
+  },
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 621.40",
+  "source_sha256": {
+    "scripts/train_robustness.py": "309f339f6c53cd95b16da3134e017866d7da82e0b0ae1024768b6aa59aaba6d3",
+    "scripts/evaluate_robustness.py": "ffb0963ab7d571d28f72daea005a6ed9955b6a17af3c001635c3814b07c43f74",
+    "scripts/audit_quality_gate.py": "f228e5df0967c6df15d36fcbe843069d2af92843545510581fe04e9b6d2bd105",
+    "src/framing.py": "f7baa5b7477fbb1c567eb10dc52fa45e0f8756c287849f4001b23ce3112dbd59",
+    "src/data.py": "cbc0a647910a65d40ddd8b154504d8b0be2a4b322e924ec4963d83e20b6847fe",
+    "src/models.py": "a125a119b1da7b24ea01f8632d0a17d211cbe78c454ddf6a3e158361dd605770",
+    "src/losses.py": "f2bf2dc6d9a4309242f6a09ac2d6c8109617365695be13baaa25e5dee9b492a1",
+    "src/metrics.py": "22bd17a39b2cd626c25adf485a4f129db65439ef3cf90a40c633a85bed77f5b6",
+    "src/preprocess.py": "9266ba99694f1bad46d6f3964f3518eded167592a8496d122b233989b13f15c9",
+    "src/quality.py": "65bb2b492a9d042a201adf105a79456fa0396ade6acf0ece6a77bb7aa8561fc0",
+    "src/utils.py": "99aefdd993c9ad94cd7b78da3f750e353eaceeffc9b9325418f59fbc182c2a80"
+  }
+}

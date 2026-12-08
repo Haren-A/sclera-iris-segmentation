@@ -1,0 +1,316 @@
+{
+  "ubipr_pairs": 11018,
+  "unpaired_masks": [],
+  "errors": [],
+  "split_coverage": 11018,
+  "cross_split_duplicates": {
+    "sha256": [],
+    "decoded_sha256": []
+  },
+  "near_duplicate_candidates": 0,
+  "near_duplicate_note": "dHash <= 2 is a screening heuristic, not proof of duplication; inspect candidates.",
+  "cache_checks": {
+    "ubipr": {
+      "count": 11018,
+      "unique_stems": 11018,
+      "shapes": {
+        "img": [
+          11018,
+          288,
+          416,
+          3
+        ],
+        "mask": [
+          11018,
+          288,
+          416
+        ],
+        "prep": [
+          11018,
+          288,
+          416,
+          3
+        ],
+        "glare": [
+          11018,
+          288,
+          416
+        ]
+      },
+      "sampled": 64,
+      "differences": [],
+      "sclera_area_quantiles": [
+        0.0025862212873931623,
+        0.007971087072649572,
+        0.01434795673076923
+      ]
+    },
+    "masd": {
+      "count": 2584,
+      "unique_stems": 2584,
+      "shapes": {
+        "img": [
+          2584,
+          288,
+          416,
+          3
+        ],
+        "mask": [
+          2584,
+          288,
+          416
+        ],
+        "prep": [
+          2584,
+          288,
+          416,
+          3
+        ],
+        "glare": [
+          2584,
+          288,
+          416
+        ]
+      },
+      "sampled": 64,
+      "differences": [],
+      "sclera_area_quantiles": [
+        0.036887770432692306,
+        0.10791432959401709,
+        0.31886601896367517
+      ]
+    }
+  },
+  "checkpoints": [
+    {
+      "run": "runs\\attunet_prep\\seed0",
+      "epoch": 13,
+      "seed": 0,
+      "config": {
+        "name": "attunet_prep",
+        "model": "attunet",
+        "base": 16,
+        "preprocessed": true,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.798552322667231,
+      "log_best": 0.79855,
+      "epochs": 15,
+      "last_minus_first_val": 0.14783000000000002,
+      "last5_gain": 0.009379999999999944,
+      "sha256": "6387a64233dde866c649793c9c92f2b76612c6cea14ade0b4dce1423ad83d08f"
+    },
+    {
+      "run": "runs\\attunet_prep\\seed1",
+      "epoch": 13,
+      "seed": 1,
+      "config": {
+        "name": "attunet_prep",
+        "model": "attunet",
+        "base": 16,
+        "preprocessed": true,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.799761286230657,
+      "log_best": 0.79976,
+      "epochs": 15,
+      "last_minus_first_val": 0.062000000000000055,
+      "last5_gain": 0.005320000000000102,
+      "sha256": "9a508c9a1b39724083e0ee7ae81a3998be18abe4307b6d31f224b223ca076ba8"
+    },
+    {
+      "run": "runs\\attunet_raw\\seed0",
+      "epoch": 13,
+      "seed": 0,
+      "config": {
+        "name": "attunet_raw",
+        "model": "attunet",
+        "base": 16,
+        "preprocessed": false,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.7998729866226212,
+      "log_best": 0.79987,
+      "epochs": 15,
+      "last_minus_first_val": 0.27666,
+      "last5_gain": 0.008080000000000087,
+      "sha256": "02d87111983d7425961d483680ab4f55519a51ffe0c42ffe5058e2960b263291"
+    },
+    {
+      "run": "runs\\attunet_raw\\seed1",
+      "epoch": 13,
+      "seed": 1,
+      "config": {
+        "name": "attunet_raw",
+        "model": "attunet",
+        "base": 16,
+        "preprocessed": false,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.8005487600018723,
+      "log_best": 0.80055,
+      "epochs": 15,
+      "last_minus_first_val": 0.05629000000000006,
+      "last5_gain": 0.00821000000000005,
+      "sha256": "4efe8c299816b2e16a5c9d5164bc6c416b2dc0dca3c7b84637059108bc0250f1"
+    },
+    {
+      "run": "runs\\resunet34_raw\\seed0",
+      "epoch": 8,
+      "seed": 0,
+      "config": {
+        "name": "resunet34_raw",
+        "model": "resunet34",
+        "base": 16,
+        "preprocessed": false,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.8074234160302574,
+      "log_best": 0.80742,
+      "epochs": 15,
+      "last_minus_first_val": 0.020300000000000096,
+      "last5_gain": 0.009580000000000033,
+      "sha256": "3993c56c9957789c5101e68517f88805aa6cfe548f145350d2db3fdb216826ba"
+    },
+    {
+      "run": "runs\\resunet34_raw\\seed1",
+      "epoch": 7,
+      "seed": 1,
+      "config": {
+        "name": "resunet34_raw",
+        "model": "resunet34",
+        "base": 16,
+        "preprocessed": false,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.8068842247462329,
+      "log_best": 0.80688,
+      "epochs": 15,
+      "last_minus_first_val": 0.026029999999999998,
+      "last5_gain": 0.005670000000000064,
+      "sha256": "dde0f3b6fd45c37d50bc6a51131a87f94dea659f03b28673c870a6c0228b4b04"
+    },
+    {
+      "run": "runs\\unet_prep\\seed0",
+      "epoch": 13,
+      "seed": 0,
+      "config": {
+        "name": "unet_prep",
+        "model": "unet",
+        "base": 16,
+        "preprocessed": true,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.797834764484724,
+      "log_best": 0.79783,
+      "epochs": 15,
+      "last_minus_first_val": 0.0998699999999999,
+      "last5_gain": 0.003170000000000006,
+      "sha256": "9a906ff290a0a76bc7f0d84db83a1a81b1ad5b11f9677f0a8159ddf7a812aa79"
+    },
+    {
+      "run": "runs\\unet_prep\\seed1",
+      "epoch": 12,
+      "seed": 1,
+      "config": {
+        "name": "unet_prep",
+        "model": "unet",
+        "base": 16,
+        "preprocessed": true,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.7962691991972892,
+      "log_best": 0.79627,
+      "epochs": 15,
+      "last_minus_first_val": 0.06884000000000001,
+      "last5_gain": 0.004049999999999998,
+      "sha256": "6151dfe3a56fccc384a4761c858f9439f3469ced0691dd8aaf5fee206e26ddb6"
+    },
+    {
+      "run": "runs\\unet_raw\\seed0",
+      "epoch": 13,
+      "seed": 0,
+      "config": {
+        "name": "unet_raw",
+        "model": "unet",
+        "base": 16,
+        "preprocessed": false,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.7991006453037585,
+      "log_best": 0.7991,
+      "epochs": 15,
+      "last_minus_first_val": 0.10565999999999998,
+      "last5_gain": 0.010830000000000006,
+      "sha256": "953f5f9b687e7a90e63a531cc410effe76714b8085f416f1e430122c8c5e49b5"
+    },
+    {
+      "run": "runs\\unet_raw\\seed1",
+      "epoch": 14,
+      "seed": 1,
+      "config": {
+        "name": "unet_raw",
+        "model": "unet",
+        "base": 16,
+        "preprocessed": false,
+        "epochs": 15,
+        "batch": 16,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "plateau_patience": 5,
+        "early_stop_patience": 15
+      },
+      "checkpoint_val": 0.7996441847147193,
+      "log_best": 0.79964,
+      "epochs": 15,
+      "last_minus_first_val": 0.06664999999999999,
+      "last5_gain": 0.008450000000000069,
+      "sha256": "b9716c1d4a70c35f2ab0969abb2037e2925445682759d393ccef4aa3d12cec3d"
+    }
+  ]
+}

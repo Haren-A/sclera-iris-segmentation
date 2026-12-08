@@ -1,0 +1,9 @@
+nvidia-smi: NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 610.88
+torch.cuda.is_available(): True
+torch 2.5.1+cu121, built with CUDA 12.1, cuDNN 90100
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+bf16 supported: True
+torch.float32   matmul 4096^2 x10: 739.8 ms (1.9 TFLOPS), conv out (16, 64, 256, 256) on cuda:0, finite=True
+torch.bfloat16  matmul 4096^2 x10: 132.7 ms (10.4 TFLOPS), conv out (16, 64, 256, 256) on cuda:0, finite=True
+torch.float16   matmul 4096^2 x10: 131.9 ms (10.4 TFLOPS), conv out (16, 64, 256, 256) on cuda:0, finite=True
+peak memory allocated: 1737 MiB

@@ -1,0 +1,13 @@
+ubipr1/
+MASD/
+data/cache/
+runs/**/*.pt
+__pycache__/
+*.pyc
+graphify-out/
+.pytest_cache/
+*.pdf
+Microsoft/
+audit_baseline_20261207/
+results/audit_20261207/tools/
+results/audit_20261207/pytest_tmp_*/

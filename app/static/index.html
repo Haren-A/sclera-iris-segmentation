@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sclera &amp; Iris Segmentation</title>
+  <meta name="description" content="Deep-learning segmentation of sclera and iris in eye photos, with proof-of-concept redness and iris-matching measurements.">
+  <link rel="icon" href="icons/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () { try { var t = localStorage.getItem("theme"); if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; document.documentElement.dataset.theme = t; } catch (e) {} })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#/segment" aria-label="Home: segment an image">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M2 16c3.6-6.4 8.6-9.6 14-9.6S26.4 9.6 30 16c-3.6 6.4-8.6 9.6-14 9.6S5.6 22.4 2 16Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="16" r="6" fill="var(--iris)"/>
+          <circle cx="16" cy="16" r="2.4" fill="var(--surface)"/>
+        </svg>
+        <span class="brand__text"><strong>Sclera &amp; Iris</strong><span>Eye segmentation lab</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/segment" data-route="segment">Segment</a>
+        <a href="#/results" data-route="results">Model &amp; results</a>
+      </nav>
+      <div class="topbar__right">
+        <span class="chip chip--device" id="deviceChip" title="Inference device"><span class="dot"></span><span id="deviceText">Connecting…</span></span>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark theme">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ============================== SEGMENT ============================== -->
+    <section class="page" id="page-segment" data-page="segment">
+      <div class="hero">
+        <div class="hero__text">
+          <span class="eyebrow"><span class="pulse" aria-hidden="true"></span>Deep-learning eye segmentation · GPU accelerated</span>
+          <h1 class="hero__title">Segment the sclera and iris, <span class="accent-text">pixel by pixel.</span></h1>
+          <p class="lead">Drop in a photo of one eye. A U-Net trained on <span id="hsTrain">thousands of</span> annotated eye images labels every pixel as sclera, iris or background, then measures sclera redness and cuts out a clean iris crop.</p>
+          <div class="hero__stats">
+            <div class="hstat"><b id="hsMiou">–</b><span>baseline study mean IoU</span></div>
+            <div class="hstat"><b id="hsTest">–</b><span>held-out test images</span></div>
+            <div class="hstat"><b id="hsSpeed">–</b><span>model time per image</span></div>
+          </div>
+          <div class="hero__cta">
+            <a class="btn" href="#analyse" id="ctaAnalyse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0-11-4.5 4.5M12 4l4.5 4.5M5 19h14"/></svg>Analyse an eye</a>
+            <a class="btn btn--ghost" href="#/results">See the results</a>
+          </div>
+        </div>
+        <figure class="hero__visual" aria-label="Live model prediction on a held-out test image">
+          <div class="showcase" id="showcase">
+            <canvas id="heroCanvas" width="600" height="400"></canvas>
+            <span class="showcase__tag"><span class="pulse" aria-hidden="true"></span><span id="heroTag">Running the model…</span></span>
+          </div>
+          <figcaption class="showcase__cap"><span><span class="sw sw--sclera"></span>Sclera</span><span><span class="sw sw--iris"></span>Iris</span><span class="muted" id="heroCap">Live prediction on held-out test images</span></figcaption>
+        </figure>
+      </div>
+
+      <!-- upload -->
+      <p id="activeModelNotice" class="muted small" hidden></p>
+      <div class="card upload" id="uploadCard">
+        <div class="upload__bar" id="analyse">
+          <div><h2>Analyse an image</h2><p class="muted small">Your photo is processed locally on this computer and is not stored.</p></div>
+          <label class="switch" title="Keep the largest iris region and the two largest sclera regions">
+            <input type="checkbox" id="ppToggle" role="switch">
+            <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+            <span class="switch__label">Post-processing</span>
+          </label>
+        </div>
+        <div class="drop" id="drop" tabindex="0" role="button" aria-describedby="dropHelp" aria-label="Upload an eye image: drop a file, press Enter to browse, or paste">
+          <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/bmp" hidden>
+          <div class="drop__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M24 31V13m0 0-7 7m7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 30v5a4 4 0 0 0 4 4h22a4 4 0 0 0 4-4v-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+          </div>
+          <p class="drop__title">Drop an eye photo here</p>
+          <p class="drop__sub">or <span class="link">browse files</span> · paste with <kbd>Ctrl</kbd>+<kbd>V</kbd></p>
+          <p class="drop__help" id="dropHelp">JPG, PNG, WebP or BMP · up to 10 MB · one eye, landscape crop from eyebrow to cheek</p>
+        </div>
+        <div class="samples">
+          <div class="samples__head"><h2 class="h-small">Try a test-set image</h2><span class="muted small">Unseen people from the held-out test split, with ground truth</span></div>
+          <div class="samples__row" id="samples" role="list">
+            <div class="thumb skeleton"></div><div class="thumb skeleton"></div><div class="thumb skeleton"></div><div class="thumb skeleton"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- file bar (after an upload) -->
+      <div class="filebar card" id="fileBar" hidden>
+        <img id="fileThumb" alt="" class="filebar__thumb">
+        <div class="filebar__meta"><strong id="fileName">image.jpg</strong><span class="muted small" id="fileInfo"></span></div>
+        <div class="progress" id="progress" hidden aria-live="polite">
+          <div class="progress__bar"><span></span></div><span class="progress__text small" id="progressText">Uploading…</span>
+        </div>
+        <button class="btn btn--ghost" id="newBtn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New image
+        </button>
+      </div>
+
+      <!-- error -->
+      <div class="card state state--error" id="errorCard" hidden role="alert">
+        <div class="state__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7.5v5.5M12 16.4v.1"/></svg></div>
+        <div><h2 id="errorTitle">That image could not be processed</h2><p id="errorMsg"></p><p class="muted" id="errorHint"></p></div>
+        <button class="btn" id="retryBtn" type="button">Try another image</button>
+      </div>
+
+      <!-- warnings -->
+      <div class="notice" id="warnings" hidden role="status"></div>
+
+      <!-- results -->
+      <div class="results" id="results" hidden>
+        <div class="card viewer">
+          <div class="viewer__bar">
+            <div class="seg" role="tablist" aria-label="View" id="viewTabs">
+              <button role="tab" data-view="original">Original</button>
+              <button role="tab" data-view="preprocessed">Preprocessed</button>
+              <button role="tab" data-view="glare">Glare</button>
+              <button role="tab" data-view="mask">Mask</button>
+              <button role="tab" data-view="overlay" aria-selected="true">Overlay</button>
+              <button role="tab" data-view="compare">Compare</button>
+              <button role="tab" data-view="gt" id="gtTab" hidden>Ground truth</button>
+              <button role="tab" data-view="error" id="errorTab" hidden>Errors</button>
+              <button role="tab" data-view="measurement" id="measurementTab" hidden>Measured sclera</button>
+            </div>
+          </div>
+          <div class="stage" id="stage">
+            <div class="stage__inner" id="stageInner">
+              <canvas id="mainCanvas" aria-label="Segmentation view" role="img"></canvas>
+              <div class="compare" id="compare" hidden>
+                <canvas id="cmpBase"></canvas>
+                <div class="compare__top" id="cmpTopWrap"><canvas id="cmpTop"></canvas></div>
+                <div class="compare__handle" id="cmpHandle" aria-hidden="true"><span></span></div>
+                <span class="compare__tag compare__tag--l">Original</span><span class="compare__tag compare__tag--r">Overlay</span>
+                <input type="range" min="0" max="100" value="50" id="cmpRange" class="compare__range" aria-label="Before and after position">
+              </div>
+            </div>
+            <div class="stage__skeleton skeleton" id="stageSkeleton" hidden></div>
+          </div>
+          <div class="viewer__foot">
+            <div class="legend" role="group" aria-label="Show or hide classes">
+              <button class="legend__item" type="button" aria-pressed="true" data-cls="1"><span class="sw sw--sclera"></span>Sclera</button>
+              <button class="legend__item" type="button" aria-pressed="true" data-cls="2"><span class="sw sw--iris"></span>Iris</button>
+              <span class="legend__item legend__item--static"><span class="sw sw--bg"></span>Background</span>
+            </div>
+            <label class="slider" id="opacityWrap"><span>Opacity</span>
+              <input type="range" id="opacity" min="0" max="100" value="55" aria-label="Overlay opacity"><output id="opacityOut">55%</output>
+            </label>
+          </div>
+          <p class="caption muted small" id="viewCaption"></p>
+          <details class="model-comparison">
+            <summary>Compare another trained model</summary>
+            <label for="comparisonModel">Comparison checkpoint (seed 0)</label>
+            <select id="comparisonModel">
+              <option value="unet_raw">U-Net, raw</option>
+              <option value="unet_prep">U-Net, glare + CLAHE</option>
+              <option value="attunet_raw">Attention U-Net, raw</option>
+              <option value="attunet_prep">Attention U-Net, glare + CLAHE</option>
+              <option value="resunet34_raw">ResNet34 U-Net, raw</option>
+            </select>
+            <button class="btn btn--small" id="compareModelBtn" type="button">Compare models</button>
+            <p id="comparisonStatus" class="muted small" role="status"></p>
+            <div id="modelComparison" class="model-comparison-grid"></div>
+          </details>
+        </div>
+
+        <aside class="side">
+          <div class="card metric">
+            <div class="metric__head"><h2 class="h-small">Regions</h2><span class="muted small">share of image · mean confidence</span></div>
+            <div class="regions" id="regions"></div>
+            <p class="muted small">Confidence is the model's mean softmax score, not a calibrated probability of correctness.</p>
+            <div class="gtbox" id="gtBox" hidden></div>
+          </div>
+
+          <div class="card metric">
+            <div class="metric__head"><h2 class="h-small">Sclera redness index</h2><span class="badge">indicator</span></div>
+            <div class="gauge" id="gauge"></div>
+            <p class="small" id="rednessNote"></p>
+            <dl class="kv small" id="labVals"></dl>
+            <p class="disclaimer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5M12 7.6v.1"/></svg>Not a medical diagnosis. An uncalibrated colour measurement that depends on camera and lighting.</p>
+          </div>
+
+          <div class="card metric">
+            <div class="metric__head"><h2 class="h-small">Iris crop</h2><button class="btn btn--small btn--ghost" id="dlCrop" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>Download</button></div>
+            <div class="crop" id="cropBox"><span class="muted small">No iris crop</span></div>
+            <p class="muted small">Full-resolution crop around the predicted iris; other pixels blacked out.</p>
+          </div>
+
+          <div class="card metric">
+            <div class="metric__head"><h2 class="h-small">Run</h2></div>
+            <dl class="kv kv--run small" id="runInfo"></dl>
+            <div class="dl-row">
+              <button class="btn btn--small btn--ghost" id="dlMask" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>Mask</button>
+              <button class="btn btn--small btn--ghost" id="dlOverlay" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>Overlay</button>
+              <button class="btn btn--small btn--ghost" id="dlJson" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>JSON</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== RESULTS ============================== -->
+    <section class="page" id="page-results" data-page="results" hidden>
+      <div class="page__head">
+        <div>
+          <h1>Model and results</h1>
+          <p class="lead">These baseline results come from saved evaluation files. Model selection used validation data; the test split contains 39 separate people. The independent audit reproduced the results and records exploratory analyses separately.</p>
+        </div>
+      </div>
+      <div id="resultsBody"><div class="card skeleton" style="height:240px"></div></div>
+      <div class="card">
+        <h2>How it works</h2>
+        <div class="pipeline" role="img" aria-label="Pipeline: input eye photo, preprocessing, segmentation network, post-processing, measurements">
+          <svg viewBox="0 0 1000 150" preserveAspectRatio="xMidYMid meet">
+            <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" class="pl-arrowhead"/></marker></defs>
+            <g class="pl-box"><rect x="6" y="30" width="160" height="90" rx="14"/><text x="86" y="68">Input</text><text x="86" y="92" class="pl-sub">one eye, RGB</text></g>
+            <g class="pl-box"><rect x="212" y="30" width="170" height="90" rx="14"/><text x="297" y="68">Preprocessing</text><text x="297" y="92" class="pl-sub">glare removal · CLAHE</text></g>
+            <g class="pl-box pl-box--accent"><rect x="428" y="30" width="170" height="90" rx="14"/><text x="513" y="68">Segmentation</text><text x="513" y="92" class="pl-sub" id="plModel">U-Net family</text></g>
+            <g class="pl-box"><rect x="644" y="30" width="160" height="90" rx="14"/><text x="724" y="68">Post-processing</text><text x="724" y="92" class="pl-sub">per-class components</text></g>
+            <g class="pl-box"><rect x="850" y="30" width="144" height="90" rx="14"/><text x="922" y="68">Measurements</text><text x="922" y="92" class="pl-sub">redness · iris crop</text></g>
+            <path d="M168 75h38" class="pl-arrow" marker-end="url(#arr)"/><path d="M384 75h38" class="pl-arrow" marker-end="url(#arr)"/><path d="M600 75h38" class="pl-arrow" marker-end="url(#arr)"/><path d="M806 75h38" class="pl-arrow" marker-end="url(#arr)"/>
+          </svg>
+        </div>
+        <p class="muted small">The pipeline image is resized to 288 × 416 (padded, never stretched). Redness is measured on the original colours, not on the enhanced image.</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="foot"><span>Research demo · not a medical device</span><span id="footModel"></span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

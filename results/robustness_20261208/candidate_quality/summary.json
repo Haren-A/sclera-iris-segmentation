@@ -1,0 +1,56 @@
+{
+  "ubipr": {
+    "images": 1704,
+    "sclera_iou_all": 0.7449637277563184,
+    "multiple_iris_regions": 1,
+    "before_fragmentation_guard": {
+      "readings_available": 1697,
+      "readings_withheld": 7,
+      "coverage": 0.9958920187793427,
+      "accepted_sclera_iou_mean": 0.7467478784422905,
+      "accepted_with_sclera_iou_below_0_5": 119,
+      "accepted_with_sclera_iou_below_0_5_fraction_of_scored_accepted": 0.07012374779021803,
+      "rejected_with_sclera_iou_at_least_0_5": 0,
+      "paired_colour_images": 1679,
+      "paired_colour_mae": 0.004195264419383155
+    },
+    "current_guard": {
+      "readings_available": 1696,
+      "readings_withheld": 8,
+      "coverage": 0.9953051643192489,
+      "accepted_sclera_iou_mean": 0.7466903817343662,
+      "accepted_with_sclera_iou_below_0_5": 119,
+      "accepted_with_sclera_iou_below_0_5_fraction_of_scored_accepted": 0.07016509433962265,
+      "rejected_with_sclera_iou_at_least_0_5": 1,
+      "paired_colour_images": 1678,
+      "paired_colour_mae": 0.0041973222681487695
+    }
+  },
+  "masd": {
+    "images": 2584,
+    "sclera_iou_all": 0.49100184517272577,
+    "multiple_iris_regions": 2,
+    "before_fragmentation_guard": {
+      "readings_available": 2571,
+      "readings_withheld": 13,
+      "coverage": 0.9949690402476781,
+      "accepted_sclera_iou_mean": 0.49346924768580036,
+      "accepted_with_sclera_iou_below_0_5": 1104,
+      "accepted_with_sclera_iou_below_0_5_fraction_of_scored_accepted": 0.4294049008168028,
+      "rejected_with_sclera_iou_at_least_0_5": 0,
+      "paired_colour_images": 2571,
+      "paired_colour_mae": 0.010237843316791447
+    },
+    "current_guard": {
+      "readings_available": 2569,
+      "readings_withheld": 15,
+      "coverage": 0.9941950464396285,
+      "accepted_sclera_iou_mean": 0.4935138946363428,
+      "accepted_with_sclera_iou_below_0_5": 1103,
+      "accepted_with_sclera_iou_below_0_5_fraction_of_scored_accepted": 0.429349941611522,
+      "rejected_with_sclera_iou_at_least_0_5": 1,
+      "paired_colour_images": 2569,
+      "paired_colour_mae": 0.010238935115186757
+    }
+  }
+}

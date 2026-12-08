@@ -1,0 +1,24 @@
+{
+  "eligible": true,
+  "selected_seed": 0,
+  "checks": [
+    {
+      "seed": 0,
+      "native_miou_delta": 0.0001452810466560095,
+      "stress_miou_gain": 0.4179275197388544,
+      "stress_gain_vs_matched_control": 0.4001848364684728,
+      "meets_requirements": true
+    },
+    {
+      "seed": 1,
+      "native_miou_delta": 0.00038731540576242285,
+      "stress_miou_gain": 0.42022137750668637,
+      "stress_gain_vs_matched_control": 0.35537764434967184,
+      "meets_requirements": true
+    }
+  ],
+  "selection_data": "Only complete UBIPr validation views; no test/MASD/user-image scores used.",
+  "claim_limit": "Synthetic annotated crops assess framing robustness, not arbitrary real-camera correctness.",
+  "checkpoint": "runs/robustness_20261208/mixed/seed0/best.pt",
+  "checkpoint_sha256": "90a9cf325354d0293a64c407eacf2186649361f9e49eb58ed2eceb368adcca95"
+}

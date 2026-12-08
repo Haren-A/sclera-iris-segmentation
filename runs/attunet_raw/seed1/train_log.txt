@@ -1,0 +1,23 @@
+run attunet_raw seed 1
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_raw', 'model': 'attunet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+ep   0 loss 0.5792 val mIoU_fg 0.7441 (sclera 0.6670, iris 0.8214) lr 1.0e-04 107s 80 img/s mem 3750MiB util 99% temp 87C clk 2211
+ep   1 loss 0.4213 val mIoU_fg 0.7586 (sclera 0.6818, iris 0.8354) lr 1.0e-04 94s 88 img/s mem 1907MiB util 100% temp 87C clk 2206
+ep   2 loss 0.3195 val mIoU_fg 0.7529 (sclera 0.6655, iris 0.8403) lr 1.0e-04 87s 95 img/s mem 1907MiB util 99% temp 86C clk 2480
+ep   3 loss 0.2267 val mIoU_fg 0.7775 (sclera 0.7017, iris 0.8542) lr 1.0e-04 83s 101 img/s mem 1907MiB util 99% temp 86C clk 2508
+ep   4 loss 0.1442 val mIoU_fg 0.7882 (sclera 0.7180, iris 0.8590) lr 1.0e-04 82s 101 img/s mem 1907MiB util 99% temp 86C clk 2535
+ep   5 loss 0.0977 val mIoU_fg 0.7843 (sclera 0.7103, iris 0.8587) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+ep   6 loss 0.0753 val mIoU_fg 0.7923 (sclera 0.7246, iris 0.8604) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+ep   7 loss 0.0643 val mIoU_fg 0.7975 (sclera 0.7322, iris 0.8636) lr 1.0e-04 83s 101 img/s mem 1907MiB util 99% temp 86C clk 2559
+ep   8 loss 0.0586 val mIoU_fg 0.7981 (sclera 0.7315, iris 0.8655) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2556
+ep   9 loss 0.0552 val mIoU_fg 0.7974 (sclera 0.7314, iris 0.8641) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+ep  10 loss 0.0529 val mIoU_fg 0.7922 (sclera 0.7268, iris 0.8583) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+ep  11 loss 0.0513 val mIoU_fg 0.7980 (sclera 0.7328, iris 0.8640) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+run attunet_raw seed 1
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_raw', 'model': 'attunet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+ep  12 loss 0.0503 val mIoU_fg 0.7983 (sclera 0.7327, iris 0.8646) lr 1.0e-04 129s 67 img/s mem 4271MiB util 94% temp 67C clk 2378
+ep  13 loss 0.0492 val mIoU_fg 0.8005 (sclera 0.7350, iris 0.8669) lr 1.0e-04 124s 67 img/s mem 1916MiB util 97% temp 73C clk 2322
+ep  14 loss 0.0487 val mIoU_fg 0.8004 (sclera 0.7330, iris 0.8681) lr 1.0e-04 129s 65 img/s mem 1916MiB util 87% temp 75C clk 2355

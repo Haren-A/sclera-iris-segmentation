@@ -1,0 +1,49 @@
+[
+ {
+  "stem": "C481_S1_I10_R",
+  "miou_fg": 0.0,
+  "iou_sclera": 0.0,
+  "iou_iris": NaN,
+  "cues": [
+   "little visible eye (GT eye area 276 px, 5th pct)",
+   "small iris (0 px)",
+   "blur (Laplacian var 25, <10th pct)"
+  ]
+ },
+ {
+  "stem": "C273_S1_I4_R",
+  "miou_fg": 0.0,
+  "iou_sclera": 0.0,
+  "iou_iris": 0.0,
+  "cues": [
+   "little visible eye (GT eye area 968 px, 5th pct)"
+  ]
+ },
+ {
+  "stem": "C273_S1_I3_L",
+  "miou_fg": 0.0,
+  "iou_sclera": 0.0,
+  "iou_iris": 0.0,
+  "cues": [
+   "little visible eye (GT eye area 0 px, 5th pct)",
+   "small iris (0 px)"
+  ]
+ },
+ {
+  "stem": "C205_S1_I12_R",
+  "miou_fg": 0.0,
+  "iou_sclera": NaN,
+  "iou_iris": 0.0,
+  "cues": [
+   "little visible eye (GT eye area 0 px, 5th pct)",
+   "small iris (0 px)"
+  ]
+ },
+ {
+  "stem": "C205_S1_I15_L",
+  "miou_fg": 0.0,
+  "iou_sclera": 0.0,
+  "iou_iris": 0.0,
+  "cues": []
+ }
+]

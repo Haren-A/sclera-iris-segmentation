@@ -1,0 +1,11 @@
+{
+ "config": "resunet34_raw",
+ "seed": 0,
+ "row": "5",
+ "model": "U-Net, ResNet34 ImageNet encoder",
+ "val_miou_fg_mean_over_seeds": 0.8071571381524072,
+ "val_miou_fg_best_seed": 0.8074223889124137,
+ "postprocessing_val_gain_miou": -0.0001918914013133155,
+ "use_postprocessing": false,
+ "checkpoint": "runs/resunet34_raw/seed0/best.pt"
+}

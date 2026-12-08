@@ -1,0 +1,9 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB",
+ "runs_finished": 10,
+ "batch_size": 16,
+ "total_training_time_h": 3.7497205555555553,
+ "mean_train_img_per_s": 102.14314285714286,
+ "mixed_precision": "bfloat16 autocast",
+ "max_epochs": 15
+}

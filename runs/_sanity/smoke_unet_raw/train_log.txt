@@ -1,0 +1,5 @@
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 1, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+ep   0 loss 0.7769 val mIoU_fg 0.7004 (sclera 0.5931, iris 0.8083) lr 1.0e-04 78s 109 img/s mem 4256MiB util 98% temp 86C clk 2270

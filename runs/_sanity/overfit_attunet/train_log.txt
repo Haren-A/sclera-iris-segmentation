@@ -1,0 +1,20 @@
+run attunet_prep seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_prep', 'model': 'attunet', 'base': 16, 'preprocessed': True, 'epochs': 16, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+ep   0 loss 1.0331 val mIoU_fg 0.0713 (sclera 0.0706, iris 0.0720) lr 1.0e-04 12s 33 img/s mem 3742MiB util nan% temp nanC clk nan
+ep   1 loss 0.9004 val mIoU_fg 0.0772 (sclera 0.0929, iris 0.0615) lr 1.0e-04 4s 100 img/s mem 1897MiB util nan% temp nanC clk nan
+ep   2 loss 0.8502 val mIoU_fg 0.2339 (sclera 0.3978, iris 0.0701) lr 1.0e-04 4s 101 img/s mem 1898MiB util nan% temp nanC clk nan
+ep   3 loss 0.8217 val mIoU_fg 0.3462 (sclera 0.6180, iris 0.0744) lr 1.0e-04 4s 100 img/s mem 1897MiB util nan% temp nanC clk nan
+ep   4 loss 0.8035 val mIoU_fg 0.4022 (sclera 0.7274, iris 0.0771) lr 1.0e-04 4s 100 img/s mem 1898MiB util nan% temp nanC clk nan
+ep   5 loss 0.7903 val mIoU_fg 0.4127 (sclera 0.7437, iris 0.0817) lr 1.0e-04 5s 87 img/s mem 1897MiB util nan% temp nanC clk nan
+ep   6 loss 0.7792 val mIoU_fg 0.4275 (sclera 0.7710, iris 0.0840) lr 1.0e-04 4s 100 img/s mem 1898MiB util nan% temp nanC clk nan
+ep   7 loss 0.7692 val mIoU_fg 0.5057 (sclera 0.7824, iris 0.2290) lr 1.0e-04 4s 98 img/s mem 1897MiB util nan% temp nanC clk nan
+ep   8 loss 0.7600 val mIoU_fg 0.6305 (sclera 0.8385, iris 0.4224) lr 1.0e-04 4s 98 img/s mem 1898MiB util nan% temp nanC clk nan
+ep   9 loss 0.7512 val mIoU_fg 0.7299 (sclera 0.8455, iris 0.6143) lr 1.0e-04 4s 94 img/s mem 1897MiB util nan% temp nanC clk nan
+ep  10 loss 0.7426 val mIoU_fg 0.7735 (sclera 0.8167, iris 0.7304) lr 1.0e-04 4s 91 img/s mem 1898MiB util nan% temp nanC clk nan
+ep  11 loss 0.7341 val mIoU_fg 0.8653 (sclera 0.8858, iris 0.8449) lr 1.0e-04 4s 96 img/s mem 1897MiB util nan% temp nanC clk nan
+ep  12 loss 0.7250 val mIoU_fg 0.9105 (sclera 0.9122, iris 0.9088) lr 1.0e-04 4s 96 img/s mem 1898MiB util nan% temp nanC clk nan
+ep  13 loss 0.7153 val mIoU_fg 0.8576 (sclera 0.8216, iris 0.8936) lr 1.0e-04 4s 95 img/s mem 1897MiB util nan% temp nanC clk nan
+ep  14 loss 0.7037 val mIoU_fg 0.8810 (sclera 0.8523, iris 0.9097) lr 1.0e-04 4s 94 img/s mem 1898MiB util nan% temp nanC clk nan
+ep  15 loss 0.6912 val mIoU_fg 0.8826 (sclera 0.8398, iris 0.9254) lr 1.0e-04 4s 94 img/s mem 1897MiB util nan% temp nanC clk nan

@@ -1,0 +1,48 @@
+{
+  "protocol": "2000 subject bootstrap draws, fixed seeds 0/1 averaged per image, then equal subject weighting. Conditional on these trained models, not a seed-population confidence interval.",
+  "subjects": 39,
+  "models": {
+    "unet_raw": {
+      "subject_macro_miou": 0.7914854506141474,
+      "percentile_95_interval": [
+        0.7700980130974396,
+        0.8106592219929142
+      ]
+    },
+    "unet_prep": {
+      "subject_macro_miou": 0.7898307280097415,
+      "percentile_95_interval": [
+        0.7682258843795607,
+        0.8088807730573233
+      ]
+    },
+    "attunet_raw": {
+      "subject_macro_miou": 0.7921341519922569,
+      "percentile_95_interval": [
+        0.7704975661630972,
+        0.8112798189090997
+      ]
+    },
+    "attunet_prep": {
+      "subject_macro_miou": 0.7910783927315562,
+      "percentile_95_interval": [
+        0.7697636815271992,
+        0.8104443564313503
+      ]
+    },
+    "resunet34_raw": {
+      "subject_macro_miou": 0.7997998689285233,
+      "percentile_95_interval": [
+        0.7788509205665034,
+        0.8185941007487402
+      ]
+    }
+  },
+  "paired_resnet_minus_unet": {
+    "mean": 0.008314418314375965,
+    "percentile_95_interval": [
+      0.006349472450096305,
+      0.010350508719063345
+    ]
+  }
+}

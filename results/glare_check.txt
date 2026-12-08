@@ -1,0 +1,5 @@
+glare check on 600 random training images (288x416), params {'gray_min': 240, 'v_min': 0.97, 's_max': 0.05, 'tophat_ksize': 7, 'tophat_min': 60, 'max_blob_frac': 0.003, 'dilate_px': 2, 'inpaint_radius': 3}:
+- images with any glare pixel: 405
+- glare pixels total: 33594, on GT sclera: 1854 (5.5% of glare), on GT iris: 5401
+- fraction of all GT sclera pixels marked as glare: 0.320%
+- worst images (fraction of their sclera marked): C443_S1_I9_L 10.94%, C213_S1_I10_R 10.44%, C93_S2_I7_R 10.20%, C133_S2_I9_L 6.50%, C311_S2_I9_R 5.54%

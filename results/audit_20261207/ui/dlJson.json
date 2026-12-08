@@ -1,0 +1,62 @@
+{
+  "size": {
+    "width": 1236,
+    "height": 853,
+    "display_width": 960,
+    "display_height": 663,
+    "model_input": [
+      288,
+      416
+    ]
+  },
+  "area_fraction": {
+    "sclera": 0.008853189493433396,
+    "iris": 0.01889573840793353,
+    "background": 0.972251072098633
+  },
+  "confidence": {
+    "background": 0.9993038773536682,
+    "sclera": 0.9617704153060913,
+    "iris": 0.980695366859436
+  },
+  "redness": {
+    "sri": 0.3007618899983198,
+    "a_star": -2.3358561967833538,
+    "b_star": -8.244087038789019,
+    "sclera_pixels_used": 1057,
+    "glare_pixels_excluded": 0,
+    "glare_fraction": 0,
+    "valid": true,
+    "invalid_reasons": [],
+    "minimum_pixels": 100
+  },
+  "quality": {
+    "blur_laplacian_variance": 119.42799377441406,
+    "dark_fraction": 0.10578598231037255,
+    "bright_fraction": 0.000008375770570892522,
+    "eye_fraction": 0.027748927901366925,
+    "eye_confidence": 0.974657416343689,
+    "sclera_glare_fraction": 0,
+    "colour_valid": true,
+    "colour_invalid_reasons": [],
+    "warnings": [],
+    "threshold_basis": "Conservative engineering safeguards; not calibrated probabilities or an eye detector."
+  },
+  "preprocessed_for_model": false,
+  "iris_crop_metadata": {
+    "width": 237,
+    "height": 145,
+    "original_resolution": true,
+    "iris_pixels": 19990
+  },
+  "glare_pixels": 22,
+  "postprocessing": false,
+  "inference_ms": 21.84,
+  "total_ms": 157.4,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "model": "U-Net (ResNet34 encoder)",
+  "checkpoint": "resunet34_raw/seed0/best.pt",
+  "warnings": [],
+  "filename": "C13_S1_I15_L.jpg"
+}

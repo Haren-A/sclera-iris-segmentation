@@ -1,0 +1,25 @@
+{
+  "review_date": "2026-12-08",
+  "reviewer": "Codex visual inspection",
+  "baseline_observation": "The baseline labels sclera inside the visible grey iris and predicts disconnected iris regions, including the pupil area. It misses the visible sclera on both sides. The fragmentation safeguard withholds colour measurements.",
+  "candidate_observation": "The candidate follows the visible iris much more plausibly as one region with a pupil opening. Its two predicted sclera patches lie beside the iris rather than inside it. However, large visible red sclera regions farther toward both corners remain labelled background; the measured patches cover only a subset of the visible sclera.",
+  "measurement_interpretation": "The candidate returns SRI 0.421126 from 1,340 pixels and passes the existing safeguards. The improved spatial placement is qualitative evidence of progress, but incomplete sclera coverage can bias the reading. A higher index and valid=true do not prove whole-eye correctness or severity. This saved preview has no ground-truth mask or clinical grade and may differ from the original upload through re-encoding.",
+  "decision": "Complete the experiment as evidence of improved framing robustness. Retain the baseline default app checkpoint; do not present the candidate as a resolved arbitrary-upload redness measurement system. New subject-separated real-camera evaluation and validated rejection remain future work.",
+  "artifacts_inspected": [
+    "results/red_eye_review_20261208/original.png",
+    "results/robustness_20261208/closeup_review/deployed_baseline/overlay.jpg",
+    "results/robustness_20261208/closeup_review/deployed_baseline/mask.png",
+    "results/robustness_20261208/closeup_review/selected_candidate/overlay.jpg",
+    "results/robustness_20261208/closeup_review/selected_candidate/mask.png",
+    "results/robustness_20261208/closeup_review/selected_candidate/measurement.png"
+  ],
+  "artifact_sha256": {
+    "results/red_eye_review_20261208/original.png": "f0f5fd5400ab3b728af3da01a5b3710bbd98bdeee0b746d46615257191caf369",
+    "results/robustness_20261208/closeup_review/deployed_baseline/overlay.jpg": "2911b30e4d7ceafbd1218e64cd34ee1e2235d87425c1798c8c8dd28b6db3808c",
+    "results/robustness_20261208/closeup_review/deployed_baseline/mask.png": "5273814322e4bcfc3eb51cbcae3e7b2e2bc860332253c2e5cdf3c425b279ce9d",
+    "results/robustness_20261208/closeup_review/selected_candidate/overlay.jpg": "ce9761dcd62de4edbc97f740dd30ddbe9b791e096f5f1f52fd24996094e556f7",
+    "results/robustness_20261208/closeup_review/selected_candidate/mask.png": "0d8709eb3ba2de42050c81e334d6b3805a9f690f99247f69d035fd6d7c83ab4b",
+    "results/robustness_20261208/closeup_review/selected_candidate/measurement.png": "74f9ecc8aad3c2a60cbf289d856343ff610f306c6a6f34d61b81839c20f782aa"
+  },
+  "candidate_checkpoint_sha256": "90a9cf325354d0293a64c407eacf2186649361f9e49eb58ed2eceb368adcca95"
+}

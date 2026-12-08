@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "experiment": "robustness_20261208",
+    "seeds": [
+      0,
+      1
+    ],
+    "modes": [
+      "mixed",
+      "native"
+    ],
+    "epochs": 8,
+    "batch_size": 8,
+    "learning_rate": 3e-05,
+    "weight_decay": 0.0001,
+    "max_total_hours": 3,
+    "validation_images_per_subject_per_stress_view": 6,
+    "max_native_miou_drop": 0.005,
+    "min_stress_miou_gain": 0.05,
+    "training": "Warm-start each matched seed from its original ResNet34 checkpoint. Native control versus 50% native / 50% original-resolution eye crops; otherwise identical optimisation and GPU augmentation.",
+    "crop_distribution": "Context log-uniform 1.2..5.0 of annotated eye bounds; aspect uniform 1.0..1.8; centre jitter +/-4%. Labels locate training crops only.",
+    "validation": "All native validation images plus fixed subject-balanced close/medium panels. Close context=1.4 aspect=1.25; medium context=2.5 aspect=1.5. Checkpoint score=0.5*native mIoU+0.25*close mIoU+0.25*medium mIoU, prioritising the native-score floor.",
+    "selection": "Select using validation only. Require native-score floor and stress gain in both candidate seeds and compare with matched native controls. Expand to all validation stress images before deployment consideration.",
+    "exclusions": "No user photo, MASD image or UBIPr test image in training or checkpoint selection. Previously inspected test/MASD results remain exploratory, not fresh independent evidence. No clinical or universal correctness claim."
+  },
+  "validation_panel": [
+    "C107_S2_I2_R",
+    "C107_S2_I11_R",
+    "C107_S2_I2_L",
+    "C107_S2_I1_R",
+    "C107_S1_I12_R",
+    "C107_S1_I10_R",
+    "C115_S1_I3_L",
+    "C115_S1_I4_L"
+  ],
+  "source_hashes": {
+    "seed0": "3993c56c9957789c5101e68517f88805aa6cfe548f145350d2db3fdb216826ba",
+    "seed1": "dde0f3b6fd45c37d50bc6a51131a87f94dea659f03b28673c870a6c0228b4b04"
+  },
+  "split_hashes": {
+    "train": "b38e3a0ea7119f61b8dda8ebf6f3100a0906ac1a0c6fc9a0f00b884b121ae0be",
+    "val": "df324a009ac8ed36c441f150df25e830625ca11efcee88d695952ee56acd3353",
+    "test": "130181944dc3cd1c68fb563e2177ceaf2dd5cbfbe0c7997863235dd66c3d9ff4"
+  }
+}

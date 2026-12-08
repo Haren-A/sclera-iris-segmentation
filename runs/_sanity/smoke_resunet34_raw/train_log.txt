@@ -1,0 +1,5 @@
+run resunet34_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'resunet34_raw', 'model': 'resunet34', 'base': 16, 'preprocessed': False, 'epochs': 1, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+ep   0 loss 0.2171 val mIoU_fg 0.7860 (sclera 0.7228, iris 0.8499) lr 1.0e-04 120s 70 img/s mem 3604MiB util 99% temp 87C clk 2133

@@ -1,0 +1,6 @@
+config,model,batch_size,runs,epochs_run_mean,train_img_per_s,epoch_time_s,peak_mem_mib,gpu_util_pct,gpu_temp_c,sm_clock_mhz,train_time_min_total
+attunet_prep,attunet,16,2,15.0,86.78,106.32,3750.2,98.75,82.26,2373.11,53.49
+attunet_raw,attunet,16,2,15.0,97.72,86.95,4271.3,98.49,80.27,2526.43,43.88
+resunet34_raw,resunet34,16,2,15.0,84.71,98.65,3604.2,99.34,83.28,2557.61,49.86
+unet_prep,unet,16,2,15.0,125.86,76.19,4260.7,97.72,76.3,2382.05,38.82
+unet_raw,unet,16,2,15.0,115.64,77.15,4260.7,89.69,74.15,2418.21,38.94

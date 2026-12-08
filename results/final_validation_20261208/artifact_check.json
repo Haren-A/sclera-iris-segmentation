@@ -1,0 +1,13 @@
+{
+  "required_documents_and_data_files": 11,
+  "report_figures": [
+    "figures/ablation_bars.png",
+    "figures/training_curves.png",
+    "figures/qualitative_grid.png",
+    "figures/failures.png",
+    "figures/redness_scatter.png",
+    "figures/iris_crops.png",
+    "figures/matching_roc.png"
+  ],
+  "missing": []
+}

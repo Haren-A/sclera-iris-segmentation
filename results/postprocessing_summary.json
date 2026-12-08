@@ -1,0 +1,62 @@
+[
+ {
+  "row": "1",
+  "config": "unet_raw",
+  "val_miou_without": 0.7993727595979485,
+  "val_miou_with": 0.7992289982317868,
+  "test_miou_without": 0.7918645955765762,
+  "test_miou_with": 0.7914275011750199,
+  "test_sclera_iou_without": 0.7274306061511906,
+  "test_sclera_iou_with": 0.726554719116572,
+  "test_iris_iou_without": 0.8576760778321952,
+  "test_iris_iou_with": 0.8576739355025988
+ },
+ {
+  "row": "2",
+  "config": "unet_prep",
+  "val_miou_without": 0.7970480865037433,
+  "val_miou_with": 0.7968245181104712,
+  "test_miou_without": 0.7906547160455561,
+  "test_miou_with": 0.7900419211734411,
+  "test_sclera_iou_without": 0.7261102723600994,
+  "test_sclera_iou_with": 0.7248371246727258,
+  "test_iris_iou_without": 0.8562565811151475,
+  "test_iris_iou_with": 0.8563065765644862
+ },
+ {
+  "row": "3",
+  "config": "attunet_raw",
+  "val_miou_without": 0.8002118930392679,
+  "val_miou_with": 0.8002015952673751,
+  "test_miou_without": 0.7928751484911112,
+  "test_miou_with": 0.7927442866453105,
+  "test_sclera_iou_without": 0.729536356476044,
+  "test_sclera_iou_with": 0.7288685348079238,
+  "test_iris_iou_without": 0.8581117934517934,
+  "test_iris_iou_with": 0.8585175539693779
+ },
+ {
+  "row": "4",
+  "config": "attunet_prep",
+  "val_miou_without": 0.7991611806389975,
+  "val_miou_with": 0.798898057114072,
+  "test_miou_without": 0.7914071294127872,
+  "test_miou_with": 0.7909048477703905,
+  "test_sclera_iou_without": 0.7283595952463695,
+  "test_sclera_iou_with": 0.7272421351967269,
+  "test_iris_iou_without": 0.8563429998597372,
+  "test_iris_iou_with": 0.8564545466531233
+ },
+ {
+  "row": "5",
+  "config": "resunet34_raw",
+  "val_miou_without": 0.8071571381524072,
+  "val_miou_with": 0.8069652467510938,
+  "test_miou_without": 0.8001693818084742,
+  "test_miou_with": 0.7997343599497104,
+  "test_sclera_iou_without": 0.7375670512185288,
+  "test_sclera_iou_with": 0.736653756932891,
+  "test_iris_iou_without": 0.864287671647956,
+  "test_iris_iou_with": 0.8643293950099986
+ }
+]

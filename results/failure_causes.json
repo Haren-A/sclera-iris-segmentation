@@ -1,0 +1,7 @@
+{
+ "C481_S1_I10_R": "near-closed, blurred eye: only two slivers of sclera are labelled and the model predicts nothing (model miss)",
+ "C273_S1_I4_R": "annotation looks misplaced: GT iris is drawn over the spectacle frame (right), the visible eye is on the left where the model predicts it",
+ "C273_S1_I3_L": "GT is empty although an open eye is visible behind spectacles (missing annotation); the prediction looks plausible",
+ "C205_S1_I12_R": "eye seen at a steep angle through spectacle glass; GT is empty and the model predicts a small iris blob",
+ "C205_S1_I15_L": "GT iris is placed at the left image edge over the spectacle frame while the eye is on the right; the model segments the visible eye (label error)"
+}

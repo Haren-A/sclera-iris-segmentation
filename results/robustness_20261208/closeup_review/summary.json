@@ -1,0 +1,81 @@
+{
+  "input": "results\\red_eye_review_20261208\\original.png",
+  "input_sha256": "f0f5fd5400ab3b728af3da01a5b3710bbd98bdeee0b746d46615257191caf369",
+  "provenance": "Saved app display preview; may differ from original uploaded bytes through re-encoding.",
+  "selection_sha256": "98e61a12151b3e3d0994f1ef90595dc416e0f24b6897fa7d9d6ce9a2d7184f90",
+  "limits": "Qualitative review after validation-only selection. No ground-truth mask or clinical grade. An available or higher colour reading does not prove correct segmentation or severity.",
+  "models": {
+    "deployed_baseline": {
+      "checkpoint": "runs\\resunet34_raw\\seed0\\best.pt",
+      "checkpoint_sha256": "3993c56c9957789c5101e68517f88805aa6cfe548f145350d2db3fdb216826ba",
+      "redness": {
+        "sri": null,
+        "a_star": null,
+        "b_star": null,
+        "sclera_pixels_used": 969,
+        "glare_pixels_excluded": 0,
+        "glare_fraction": 0.0,
+        "valid": false,
+        "invalid_reasons": [
+          "Multiple substantial iris regions were predicted. Segmentation may be fragmented or contain more than one eye; inspect the overlay. Colour measurement is withheld."
+        ],
+        "minimum_pixels": 100
+      },
+      "quality": {
+        "blur_laplacian_variance": 446.89349365234375,
+        "dark_fraction": 0.012387062668204536,
+        "bright_fraction": 9.611687812379854e-05,
+        "eye_fraction": 0.027573529411764705,
+        "eye_confidence": 0.8567774295806885,
+        "sclera_glare_fraction": 0.0,
+        "large_iris_regions": 2,
+        "colour_valid": false,
+        "colour_invalid_reasons": [
+          "Multiple substantial iris regions were predicted. Segmentation may be fragmented or contain more than one eye; inspect the overlay. Colour measurement is withheld."
+        ],
+        "warnings": [
+          "Multiple substantial iris regions were predicted. Segmentation may be fragmented or contain more than one eye; inspect the overlay. Colour measurement is withheld."
+        ],
+        "threshold_basis": "Conservative engineering safeguards; not calibrated probabilities or an eye detector."
+      },
+      "area_fraction": {
+        "sclera": 0.011642156862745098,
+        "iris": 0.015931372549019607,
+        "background": 0.9724264705882353
+      }
+    },
+    "selected_candidate": {
+      "checkpoint": "runs\\robustness_20261208\\mixed\\seed0\\best.pt",
+      "checkpoint_sha256": "90a9cf325354d0293a64c407eacf2186649361f9e49eb58ed2eceb368adcca95",
+      "redness": {
+        "sri": 0.4211260069019489,
+        "a_star": 24.674626865671655,
+        "b_star": 12.036567164179104,
+        "sclera_pixels_used": 1340,
+        "glare_pixels_excluded": 0,
+        "glare_fraction": 0.0,
+        "valid": true,
+        "invalid_reasons": [],
+        "minimum_pixels": 100
+      },
+      "quality": {
+        "blur_laplacian_variance": 446.89349365234375,
+        "dark_fraction": 0.012387062668204536,
+        "bright_fraction": 9.611687812379854e-05,
+        "eye_fraction": 0.10480344098423683,
+        "eye_confidence": 0.9443390965461731,
+        "sclera_glare_fraction": 0.0,
+        "large_iris_regions": 1,
+        "colour_valid": true,
+        "colour_invalid_reasons": [],
+        "warnings": [],
+        "threshold_basis": "Conservative engineering safeguards; not calibrated probabilities or an eye detector."
+      },
+      "area_fraction": {
+        "sclera": 0.016099577085736255,
+        "iris": 0.08870386389850057,
+        "background": 0.8951965590157631
+      }
+    }
+  }
+}

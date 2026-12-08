@@ -1,0 +1,15 @@
+{
+ "e2e": {
+  "image": "C13_S1_I15_L.jpg",
+  "sclera_area_text": "0.89%",
+  "run_info": "Inference | 63.1 ms | Total request | 195 ms | Device | RTX 4050 Laptop GPU | Model | U-Net (ResNet34 encoder) | Post-processing | Off | Image | 1236 \u00d7 853",
+  "console_errors": [],
+  "passed": true,
+  "drop_and_paste": true,
+  "external_requests": [],
+  "external_network_blocked": true,
+  "downloads_verified": 4
+ },
+ "console_errors_all": []
+}
+45 screenshots in results\final_validation_20261208\ui

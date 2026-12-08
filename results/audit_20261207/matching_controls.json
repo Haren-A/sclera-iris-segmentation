@@ -1,0 +1,29 @@
+{
+  "gt_mask": {
+    "auc": 0.6668652544008313,
+    "eer": 0.36823212782091175,
+    "images": 1543,
+    "subjects": 39,
+    "genuine_pairs": 5760,
+    "impostor_pairs": 435852,
+    "protocol": "Both pair classes cross sessions; same-subject opposite-eye pairs excluded."
+  },
+  "pred_mask": {
+    "auc": 0.7166113824267693,
+    "eer": 0.33889990180152896,
+    "images": 1543,
+    "subjects": 39,
+    "genuine_pairs": 5760,
+    "impostor_pairs": 435852,
+    "protocol": "Both pair classes cross sessions; same-subject opposite-eye pairs excluded."
+  },
+  "unmasked_pred_box": {
+    "auc": 0.6788112295716205,
+    "eer": 0.3694340051210044,
+    "images": 1543,
+    "subjects": 39,
+    "genuine_pairs": 5760,
+    "impostor_pairs": 435852,
+    "protocol": "Both pair classes cross sessions; same-subject opposite-eye pairs excluded."
+  }
+}

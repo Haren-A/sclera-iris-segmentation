@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "mocked_override_metadata": false,
+      "screenshot": "baseline_1440.png"
+    },
+    {
+      "width": 1440,
+      "mocked_override_metadata": true,
+      "screenshot": "override_metadata_1440.png"
+    },
+    {
+      "width": 390,
+      "mocked_override_metadata": false,
+      "screenshot": "baseline_390.png"
+    },
+    {
+      "width": 390,
+      "mocked_override_metadata": true,
+      "screenshot": "override_metadata_390.png"
+    }
+  ],
+  "browser_errors": [],
+  "scope": "Real baseline server; overridden model-info responses exercise the attribution UI. This does not test candidate inference or deploy a candidate."
+}

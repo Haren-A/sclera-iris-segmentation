@@ -1,0 +1,6 @@
+{
+ "unet_raw_val_miou": 0.7991006453037585,
+ "unet_prep_val_miou": 0.797834764484724,
+ "seeds_used": 1,
+ "choice": "resunet34_raw"
+}

@@ -1,0 +1,56 @@
+{
+  "ubipr": {
+    "images": 1704,
+    "sclera_iou_all": 0.7432923745535117,
+    "multiple_iris_regions": 1,
+    "before_fragmentation_guard": {
+      "readings_available": 1694,
+      "readings_withheld": 10,
+      "coverage": 0.994131455399061,
+      "accepted_sclera_iou_mean": 0.7456141224567058,
+      "accepted_with_sclera_iou_below_0_5": 120,
+      "accepted_with_sclera_iou_below_0_5_fraction_of_scored_accepted": 0.07083825265643448,
+      "rejected_with_sclera_iou_at_least_0_5": 1,
+      "paired_colour_images": 1676,
+      "paired_colour_mae": 0.0041810817671098675
+    },
+    "current_guard": {
+      "readings_available": 1694,
+      "readings_withheld": 10,
+      "coverage": 0.994131455399061,
+      "accepted_sclera_iou_mean": 0.7456141224567058,
+      "accepted_with_sclera_iou_below_0_5": 120,
+      "accepted_with_sclera_iou_below_0_5_fraction_of_scored_accepted": 0.07083825265643448,
+      "rejected_with_sclera_iou_at_least_0_5": 1,
+      "paired_colour_images": 1676,
+      "paired_colour_mae": 0.0041810817671098675
+    }
+  },
+  "masd": {
+    "images": 2584,
+    "sclera_iou_all": 0.1458013493499511,
+    "multiple_iris_regions": 413,
+    "before_fragmentation_guard": {
+      "readings_available": 1549,
+      "readings_withheld": 1035,
+      "coverage": 0.5994582043343654,
+      "accepted_sclera_iou_mean": 0.24301381776054695,
+      "accepted_with_sclera_iou_below_0_5": 1514,
+      "accepted_with_sclera_iou_below_0_5_fraction_of_scored_accepted": 0.9774047772756617,
+      "rejected_with_sclera_iou_at_least_0_5": 0,
+      "paired_colour_images": 1549,
+      "paired_colour_mae": 0.019761890116141774
+    },
+    "current_guard": {
+      "readings_available": 1278,
+      "readings_withheld": 1306,
+      "coverage": 0.49458204334365324,
+      "accepted_sclera_iou_mean": 0.24775679869935469,
+      "accepted_with_sclera_iou_below_0_5": 1244,
+      "accepted_with_sclera_iou_below_0_5_fraction_of_scored_accepted": 0.97339593114241,
+      "rejected_with_sclera_iou_at_least_0_5": 1,
+      "paired_colour_images": 1278,
+      "paired_colour_mae": 0.02022030031035175
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "train": {
+  "images": 7754,
+  "subjects": 183
+ },
+ "val": {
+  "images": 1704,
+  "subjects": 39
+ },
+ "test": {
+  "images": 1560,
+  "subjects": 39
+ }
+}

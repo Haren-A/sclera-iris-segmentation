@@ -1,0 +1,2 @@
+epoch,train_loss,val_miou_fg,val_iou_sclera,val_iou_iris,val_dice_sclera,val_dice_iris,lr,epoch_time_s,train_img_per_s,peak_mem_mib,gpu_util,gpu_temp,sm_clock,power_w
+0,0.78854,0.66011,0.6392,0.6814,0.76402,0.79476,0.0001,108.73,78.986,3750.2,99.1,87.4,2127,55.204

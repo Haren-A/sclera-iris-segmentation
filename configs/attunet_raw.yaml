@@ -1,0 +1,10 @@
+name: attunet_raw
+model: attunet
+base: 16
+preprocessed: false
+epochs: 15
+batch: 16
+lr: 1.0e-4
+weight_decay: 1.0e-4
+plateau_patience: 5
+early_stop_patience: 15

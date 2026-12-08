@@ -1,0 +1,25 @@
+{
+  "batch_launched_from_parent_directory": true,
+  "inherited_checkpoint_overridden": true,
+  "checkpoint": "robustness_20261208/mixed/seed0/best.pt",
+  "checkpoint_sha256": "90a9cf325354d0293a64c407eacf2186649361f9e49eb58ed2eceb368adcca95",
+  "baseline_results_match_active_checkpoint": false,
+  "experimental_notice_visible": true,
+  "user_preview_upload_passed": true,
+  "preview_redness": {
+    "sri": 0.3551601919156593,
+    "a_star": 2.959036144578306,
+    "b_star": 1.9421686746987916,
+    "sclera_pixels_used": 415,
+    "glare_pixels_excluded": 4,
+    "glare_fraction": 0.00954653937947494,
+    "valid": true,
+    "invalid_reasons": [],
+    "minimum_pixels": 100
+  },
+  "desktop_phone_no_horizontal_overflow": true,
+  "browser_errors": [],
+  "api_regression_tests_passed": 16,
+  "temporary_server_stopped": true,
+  "cleanup_note": "taskkill process-tree cleanup timed out; stopped the verified temporary port-8799 server and launcher using psutil and confirmed the port closed."
+}

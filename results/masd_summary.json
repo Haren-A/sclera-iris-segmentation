@@ -1,0 +1,10 @@
+{
+ "n_images": 2584,
+ "sclera_iou": 0.1458071971441724,
+ "sclera_dice": 0.2217002359949286,
+ "sclera_precision": 0.9083346089671255,
+ "sclera_recall": 0.14645510112816965,
+ "sclera_iou_median": 0.0824380848341981,
+ "ubipr_test_sclera_iou": 0.7387973559195684,
+ "ubipr_test_sclera_dice": 0.8319038901610496
+}

@@ -1,0 +1,53 @@
+{
+  "mode": "mixed",
+  "seed": 0,
+  "epochs_completed": 8,
+  "best_epoch": 7,
+  "baseline": {
+    "native": {
+      "miou_fg": 0.8074281175413617,
+      "iou_sclera": 0.743304239078854,
+      "iou_iris": 0.8721333717132762,
+      "mdice_fg": 0.8786412034991452
+    },
+    "close": {
+      "miou_fg": 0.0689543523382992,
+      "iou_sclera": 0.07129282242081178,
+      "iou_iris": 0.06720562149423674,
+      "mdice_fg": 0.11376041652725896
+    },
+    "medium": {
+      "miou_fg": 0.717733221265392,
+      "iou_sclera": 0.6696523743224607,
+      "iou_iris": 0.7691008238658696,
+      "mdice_fg": 0.8108167915994563
+    }
+  },
+  "selected_validation": {
+    "native": {
+      "miou_fg": 0.8075617232926067,
+      "iou_sclera": 0.7449674856734846,
+      "iou_iris": 0.8704523680810082,
+      "mdice_fg": 0.878732204734549
+    },
+    "close": {
+      "miou_fg": 0.8239898749861837,
+      "iou_sclera": 0.7719457514863194,
+      "iou_iris": 0.8792092169398306,
+      "mdice_fg": 0.8912635343124393
+    },
+    "medium": {
+      "miou_fg": 0.8097906834559678,
+      "iou_sclera": 0.7427600665900568,
+      "iou_iris": 0.8803589167447938,
+      "mdice_fg": 0.8806106634263312
+    }
+  },
+  "stress_gain": 0.42354649241923015,
+  "native_floor_met": true,
+  "stress_gain_requirement_met": true,
+  "budget_reached": false,
+  "elapsed_seconds_this_invocation": 908.7500000000001,
+  "checkpoint": "runs\\robustness_20261208\\mixed\\seed0\\best.pt",
+  "smoke_only": false
+}

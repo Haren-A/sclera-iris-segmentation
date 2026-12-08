@@ -1,0 +1,6 @@
+{
+ "best_val_miou_fg": 0.804636961873353,
+ "epochs_run": 30,
+ "total_time_s": null,
+ "wall_time_s_last_attempt": 2298.044133424759
+}

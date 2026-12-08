@@ -1,0 +1,23 @@
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 20, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+ep   0 loss 0.7769 val mIoU_fg 0.6915 (sclera 0.5857, iris 0.7976) lr 1.0e-04 68s 124 img/s mem 4256MiB util 94% temp 69C clk 2582
+ep   1 loss 0.5702 val mIoU_fg 0.7172 (sclera 0.6297, iris 0.8052) lr 1.0e-04 58s 142 img/s mem 1510MiB util 99% temp 74C clk 2580
+ep   2 loss 0.4414 val mIoU_fg 0.7429 (sclera 0.6424, iris 0.8435) lr 1.0e-04 58s 142 img/s mem 1509MiB util 99% temp 76C clk 2580
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+ep   3 loss 0.3456 val mIoU_fg 0.7156 (sclera 0.6017, iris 0.8295) lr 1.0e-04 67s 126 img/s mem 4261MiB util 97% temp 63C clk 2589
+ep   4 loss 0.2682 val mIoU_fg 0.7608 (sclera 0.6918, iris 0.8298) lr 1.0e-04 57s 145 img/s mem 1517MiB util 92% temp 68C clk 2580
+ep   5 loss 0.2022 val mIoU_fg 0.7789 (sclera 0.7002, iris 0.8583) lr 1.0e-04 57s 146 img/s mem 1517MiB util 95% temp 73C clk 2580
+ep   6 loss 0.1463 val mIoU_fg 0.7873 (sclera 0.7162, iris 0.8595) lr 1.0e-04 57s 145 img/s mem 1517MiB util 96% temp 75C clk 2580
+ep   7 loss 0.1041 val mIoU_fg 0.7940 (sclera 0.7268, iris 0.8620) lr 1.0e-04 61s 136 img/s mem 1517MiB util 97% temp 77C clk 2580
+ep   8 loss 0.0788 val mIoU_fg 0.7905 (sclera 0.7196, iris 0.8623) lr 1.0e-04 64s 130 img/s mem 1517MiB util 90% temp 77C clk 2566
+ep   9 loss 0.0663 val mIoU_fg 0.7936 (sclera 0.7224, iris 0.8661) lr 1.0e-04 66s 128 img/s mem 1517MiB util 68% temp 74C clk 2571
+ep  10 loss 0.0597 val mIoU_fg 0.7863 (sclera 0.7203, iris 0.8537) lr 1.0e-04 71s 115 img/s mem 1517MiB util 90% temp 74C clk 2580
+ep  11 loss 0.0555 val mIoU_fg 0.7978 (sclera 0.7300, iris 0.8664) lr 1.0e-04 61s 136 img/s mem 1517MiB util 96% temp 75C clk 2580
+ep  12 loss 0.0530 val mIoU_fg 0.7923 (sclera 0.7286, iris 0.8579) lr 1.0e-04 60s 137 img/s mem 1517MiB util 95% temp 76C clk 2580
+ep  13 loss 0.0514 val mIoU_fg 0.7991 (sclera 0.7314, iris 0.8676) lr 1.0e-04 57s 145 img/s mem 1517MiB util 97% temp 76C clk 2580
+ep  14 loss 0.0502 val mIoU_fg 0.7971 (sclera 0.7272, iris 0.8680) lr 1.0e-04 58s 144 img/s mem 1517MiB util 97% temp 77C clk 2580

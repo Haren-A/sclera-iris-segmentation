@@ -1,0 +1,134 @@
+{
+  "baseline_seed0": {
+    "native": {
+      "miou_fg": 0.8074003725684357,
+      "iou_sclera": 0.7432575160603624,
+      "iou_iris": 0.8721256120609251,
+      "mdice_fg": 0.8786226666263601
+    },
+    "close": {
+      "miou_fg": 0.07271518586766466,
+      "iou_sclera": 0.07332249353076413,
+      "iou_iris": 0.07279321889473356,
+      "mdice_fg": 0.11836545850711437
+    },
+    "medium": {
+      "miou_fg": 0.7194717810606669,
+      "iou_sclera": 0.6723305785309295,
+      "iou_iris": 0.772464209889553,
+      "mdice_fg": 0.811561022137301
+    },
+    "checkpoint_epoch": 9,
+    "checkpoint_sha256": "3993c56c9957789c5101e68517f88805aa6cfe548f145350d2db3fdb216826ba"
+  },
+  "mixed_seed0": {
+    "native": {
+      "miou_fg": 0.8075456536150917,
+      "iou_sclera": 0.7449423487213793,
+      "iou_iris": 0.870446046747315,
+      "mdice_fg": 0.8787174946685136
+    },
+    "close": {
+      "miou_fg": 0.8197790280109998,
+      "iou_sclera": 0.766182722561195,
+      "iou_iris": 0.8739313345077842,
+      "mdice_fg": 0.8882458794612544
+    },
+    "medium": {
+      "miou_fg": 0.8082629783950406,
+      "iou_sclera": 0.7437784510084474,
+      "iou_iris": 0.8733177274139802,
+      "mdice_fg": 0.8798639678795658
+    },
+    "checkpoint_epoch": 7,
+    "checkpoint_sha256": "90a9cf325354d0293a64c407eacf2186649361f9e49eb58ed2eceb368adcca95"
+  },
+  "native_seed0": {
+    "native": {
+      "miou_fg": 0.8073932075337016,
+      "iou_sclera": 0.7435410551379087,
+      "iou_iris": 0.8719235730662627,
+      "mdice_fg": 0.878500305678737
+    },
+    "close": {
+      "miou_fg": 0.09912468154699973,
+      "iou_sclera": 0.0601205372209105,
+      "iou_iris": 0.13904987444873368,
+      "mdice_fg": 0.15890050417343274
+    },
+    "medium": {
+      "miou_fg": 0.728547651922095,
+      "iou_sclera": 0.6786848044620588,
+      "iou_iris": 0.7835416913683715,
+      "mdice_fg": 0.8178320777666005
+    },
+    "checkpoint_epoch": 1,
+    "checkpoint_sha256": "4beeb923471cd74204ed9fd6553273059e551b6219923745eb67d77e1bda7e6f"
+  },
+  "baseline_seed1": {
+    "native": {
+      "miou_fg": 0.8068805720960253,
+      "iou_sclera": 0.7421656380871853,
+      "iou_iris": 0.872179266944341,
+      "mdice_fg": 0.8783867968108556
+    },
+    "close": {
+      "miou_fg": 0.0659068032357599,
+      "iou_sclera": 0.031755237669418776,
+      "iou_iris": 0.1006213795798427,
+      "mdice_fg": 0.10532921781979965
+    },
+    "medium": {
+      "miou_fg": 0.7118574065091129,
+      "iou_sclera": 0.6292145950766885,
+      "iou_iris": 0.7997329930895501,
+      "mdice_fg": 0.800597744014344
+    },
+    "checkpoint_epoch": 8,
+    "checkpoint_sha256": "dde0f3b6fd45c37d50bc6a51131a87f94dea659f03b28673c870a6c0228b4b04"
+  },
+  "mixed_seed1": {
+    "native": {
+      "miou_fg": 0.8072678875017877,
+      "iou_sclera": 0.7422717283969392,
+      "iou_iris": 0.8726046591284361,
+      "mdice_fg": 0.8787972660511733
+    },
+    "close": {
+      "miou_fg": 0.8096053106932,
+      "iou_sclera": 0.7517178264061601,
+      "iou_iris": 0.8680864888581279,
+      "mdice_fg": 0.8821824581984132
+    },
+    "medium": {
+      "miou_fg": 0.8086016540650455,
+      "iou_sclera": 0.7435482905124025,
+      "iou_iris": 0.8736995435977887,
+      "mdice_fg": 0.8803144865577495
+    },
+    "checkpoint_epoch": 8,
+    "checkpoint_sha256": "4aaf37e1047d097b771946ef4790a5b9ff1a8bffcb14c041a9a44bc5fe43022d"
+  },
+  "native_seed1": {
+    "native": {
+      "miou_fg": 0.8077987634217958,
+      "iou_sclera": 0.7430859203452772,
+      "iou_iris": 0.8734258643876293,
+      "mdice_fg": 0.8788028776109722
+    },
+    "close": {
+      "miou_fg": 0.16488495525735336,
+      "iou_sclera": 0.11080079074236072,
+      "iou_iris": 0.22024882424786452,
+      "mdice_fg": 0.24867351842799923
+    },
+    "medium": {
+      "miou_fg": 0.7425667208015485,
+      "iou_sclera": 0.6756221755939245,
+      "iou_iris": 0.8135630000389222,
+      "mdice_fg": 0.8304106385954377
+    },
+    "checkpoint_epoch": 6,
+    "checkpoint_sha256": "1f1c2871486cd41da0f6948b1456e2238d9da134ae9f86c477ecad235b12096c"
+  }
+}

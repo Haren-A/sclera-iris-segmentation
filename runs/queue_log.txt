@@ -1,0 +1,358 @@
+
+=== unet_raw seed 0 (attempt 1) 12:23:24 ===
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 30, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 27.0s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+ep   0 loss 0.7769 val mIoU_fg 0.6873 (sclera 0.5741, iris 0.8006) lr 1.0e-04 83s 103 img/s mem 4256MiB util 99% temp 87C clk 2122
+ep   1 loss 0.5701 val mIoU_fg 0.7222 (sclera 0.6358, iris 0.8096) lr 1.0e-04 75s 111 img/s mem 1509MiB util 98% temp 89C clk 1996
+ep   2 loss 0.4415 val mIoU_fg 0.7395 (sclera 0.6376, iris 0.8414) lr 1.0e-04 73s 112 img/s mem 1508MiB util 89% temp 88C clk 1929
+ep   3 loss 0.3457 val mIoU_fg 0.7173 (sclera 0.6086, iris 0.8261) lr 1.0e-04 73s 114 img/s mem 1508MiB util 99% temp 88C clk 1935
+ep   4 loss 0.2683 val mIoU_fg 0.7619 (sclera 0.6913, iris 0.8325) lr 1.0e-04 72s 115 img/s mem 1508MiB util 98% temp 88C clk 1894
+ep   5 loss 0.2021 val mIoU_fg 0.7810 (sclera 0.7036, iris 0.8596) lr 1.0e-04 88s 95 img/s mem 1508MiB util 98% temp 85C clk 1576
+ep   6 loss 0.1463 val mIoU_fg 0.7880 (sclera 0.7176, iris 0.8595) lr 1.0e-04 103s 80 img/s mem 1508MiB util 99% temp 76C clk 1125
+ep   7 loss 0.1066 val mIoU_fg 0.7943 (sclera 0.7276, iris 0.8617) lr 1.0e-04 104s 80 img/s mem 1508MiB util 99% temp 74C clk 1125
+ep   8 loss 0.0813 val mIoU_fg 0.7873 (sclera 0.7151, iris 0.8604) lr 1.0e-04 104s 80 img/s mem 1508MiB util 98% temp 72C clk 1125
+ep   9 loss 0.0671 val mIoU_fg 0.7939 (sclera 0.7240, iris 0.8651) lr 1.0e-04 104s 79 img/s mem 1508MiB util 99% temp 71C clk 1110
+ep  10 loss 0.0598 val mIoU_fg 0.7919 (sclera 0.7271, iris 0.8579) lr 1.0e-04 104s 79 img/s mem 1508MiB util 98% temp 71C clk 1110
+ep  11 loss 0.0555 val mIoU_fg 0.7981 (sclera 0.7301, iris 0.8668) lr 1.0e-04 105s 79 img/s mem 1508MiB util 98% temp 70C clk 1110
+ep  12 loss 0.0529 val mIoU_fg 0.7935 (sclera 0.7286, iris 0.8596) lr 1.0e-04 103s 81 img/s mem 1508MiB util 98% temp 71C clk 1292
+ep  13 loss 0.0514 val mIoU_fg 0.7996 (sclera 0.7328, iris 0.8677) lr 1.0e-04 99s 84 img/s mem 1508MiB util 99% temp 71C clk 1368
+ep  14 loss 0.0502 val mIoU_fg 0.7982 (sclera 0.7297, iris 0.8679) lr 1.0e-04 76s 108 img/s mem 1508MiB util 99% temp 78C clk 1881
+ep  15 loss 0.0493 val mIoU_fg 0.8004 (sclera 0.7326, iris 0.8689) lr 1.0e-04 57s 146 img/s mem 1508MiB util 98% temp 86C clk 2544
+ep  16 loss 0.0485 val mIoU_fg 0.7993 (sclera 0.7322, iris 0.8673) lr 1.0e-04 56s 147 img/s mem 1508MiB util 99% temp 83C clk 2565
+ep  17 loss 0.0479 val mIoU_fg 0.7981 (sclera 0.7310, iris 0.8661) lr 1.0e-04 56s 147 img/s mem 1508MiB util 99% temp 82C clk 2565
+ep  18 loss 0.0476 val mIoU_fg 0.7990 (sclera 0.7303, iris 0.8684) lr 1.0e-04 58s 143 img/s mem 1508MiB util 99% temp 80C clk 2544
+ep  19 loss 0.0472 val mIoU_fg 0.8002 (sclera 0.7328, iris 0.8689) lr 1.0e-04 58s 143 img/s mem 1508MiB util 98% temp 79C clk 2565
+ep  20 loss 0.0468 val mIoU_fg 0.7991 (sclera 0.7338, iris 0.8656) lr 1.0e-04 57s 144 img/s mem 1508MiB util 89% temp 79C clk 2566
+ep  21 loss 0.0466 val mIoU_fg 0.7996 (sclera 0.7324, iris 0.8685) lr 5.0e-05 56s 147 img/s mem 1508MiB util 99% temp 80C clk 2565
+ep  22 loss 0.0455 val mIoU_fg 0.8022 (sclera 0.7358, iris 0.8705) lr 5.0e-05 58s 141 img/s mem 1508MiB util 99% temp 79C clk 2566
+ep  23 loss 0.0451 val mIoU_fg 0.8014 (sclera 0.7347, iris 0.8689) lr 5.0e-05 57s 146 img/s mem 1508MiB util 99% temp 78C clk 2565
+ep  24 loss 0.0451 val mIoU_fg 0.8023 (sclera 0.7364, iris 0.8695) lr 5.0e-05 57s 146 img/s mem 1508MiB util 99% temp 78C clk 2565
+ep  25 loss 0.0451 val mIoU_fg 0.8020 (sclera 0.7358, iris 0.8691) lr 5.0e-05 57s 146 img/s mem 1508MiB util 99% temp 78C clk 2565
+ep  26 loss 0.0447 val mIoU_fg 0.8046 (sclera 0.7388, iris 0.8723) lr 5.0e-05 61s 137 img/s mem 1508MiB util 89% temp 76C clk 2576
+ep  27 loss 0.0446 val mIoU_fg 0.8039 (sclera 0.7384, iris 0.8702) lr 5.0e-05 58s 142 img/s mem 1508MiB util 98% temp 77C clk 2580
+ep  28 loss 0.0445 val mIoU_fg 0.8028 (sclera 0.7367, iris 0.8698) lr 5.0e-05 56s 147 img/s mem 1508MiB util 98% temp 76C clk 2580
+ep  29 loss 0.0444 val mIoU_fg 0.8030 (sclera 0.7372, iris 0.8705) lr 5.0e-05 59s 141 img/s mem 1508MiB util 98% temp 77C clk 2580
+finished: best val mIoU_fg 0.8046
+
+=== unet_prep seed 0 (attempt 1) 13:01:42 ===
+run unet_prep seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_prep', 'model': 'unet', 'base': 16, 'preprocessed': True, 'epochs': 30, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 43.9s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+ep   0 loss 0.7757 val mIoU_fg 0.6943 (sclera 0.5974, iris 0.7917) lr 1.0e-04 88s 97 img/s mem 4256MiB util 89% temp 64C clk 2588
+ep   1 loss 0.5682 val mIoU_fg 0.7311 (sclera 0.6577, iris 0.8058) lr 1.0e-04 61s 137 img/s mem 1510MiB util 99% temp 72C clk 2580
+ep   2 loss 0.4410 val mIoU_fg 0.7448 (sclera 0.6500, iris 0.8395) lr 1.0e-04 59s 140 img/s mem 1510MiB util 99% temp 75C clk 2580
+ep   3 loss 0.3463 val mIoU_fg 0.7288 (sclera 0.6394, iris 0.8186) lr 1.0e-04 66s 124 img/s mem 1510MiB util 99% temp 75C clk 2580
+ep   4 loss 0.2697 val mIoU_fg 0.7611 (sclera 0.6841, iris 0.8381) lr 1.0e-04 57s 145 img/s mem 1510MiB util 99% temp 77C clk 2565
+ep   5 loss 0.2045 val mIoU_fg 0.7833 (sclera 0.7093, iris 0.8581) lr 1.0e-04 56s 148 img/s mem 1510MiB util 99% temp 77C clk 2565
+ep   6 loss 0.1512 val mIoU_fg 0.7847 (sclera 0.7130, iris 0.8576) lr 1.0e-04 56s 148 img/s mem 1510MiB util 99% temp 77C clk 2565
+ep   7 loss 0.1123 val mIoU_fg 0.7938 (sclera 0.7269, iris 0.8612) lr 1.0e-04 56s 148 img/s mem 1510MiB util 99% temp 76C clk 2565
+
+=== unet_raw seed 0 (attempt 1) 13:12:19 ===
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 20, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 26.3s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+ep   0 loss 0.7769 val mIoU_fg 0.6915 (sclera 0.5857, iris 0.7976) lr 1.0e-04 68s 124 img/s mem 4256MiB util 94% temp 69C clk 2582
+ep   1 loss 0.5702 val mIoU_fg 0.7172 (sclera 0.6297, iris 0.8052) lr 1.0e-04 58s 142 img/s mem 1510MiB util 99% temp 74C clk 2580
+ep   2 loss 0.4414 val mIoU_fg 0.7429 (sclera 0.6424, iris 0.8435) lr 1.0e-04 58s 142 img/s mem 1509MiB util 99% temp 76C clk 2580
+
+=== unet_raw seed 0 (attempt 1) 13:16:38 ===
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 28.3s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+Traceback (most recent call last):
+  File "C:\Users\Haren A\OneDrive\Desktop\cv_pro\scripts\train.py", line 168, in <module>
+    main()
+  File "C:\Users\Haren A\OneDrive\Desktop\cv_pro\scripts\train.py", line 93, in main
+    loader.g.set_state(ck["loader_rng"]); torch.cuda.set_rng_state(ck["cuda_rng"])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: RNG state must be a torch.ByteTensor
+!!! unet_raw seed 0 exited with 1; retrying (resumes from last.pt)
+
+=== unet_raw seed 0 (attempt 2) 13:17:13 ===
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 20.0s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+Traceback (most recent call last):
+  File "C:\Users\Haren A\OneDrive\Desktop\cv_pro\scripts\train.py", line 168, in <module>
+    main()
+  File "C:\Users\Haren A\OneDrive\Desktop\cv_pro\scripts\train.py", line 93, in main
+    loader.g.set_state(ck["loader_rng"]); torch.cuda.set_rng_state(ck["cuda_rng"])
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: RNG state must be a torch.ByteTensor
+!!! unet_raw seed 0 exited with 1; retrying (resumes from last.pt)
+
+=== unet_raw seed 0 (attempt 3) 13:17:43 ===
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 19.0s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+Traceback (most recent call last):
+  File "C:\Users\Haren A\OneDrive\Desktop\cv_pro\scripts\train.py", line 168, in <module>
+    main()
+  File "C:\Users\Haren A\OneDrive\Desktop\cv_pro\scripts\train.py", line 93, in main
+    loader.g.set_state(ck["loader_rng"].cpu()); torch.cuda.set_rng_state(ck["cuda_rng"].cpu())
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: RNG state must be a torch.ByteTensor
+!!! unet_raw seed 0 exited with 1; retrying (resumes from last.pt)
+
+=== unet_prep seed 0 (attempt 1) 13:18:13 ===
+=== queue restarted after resume fix 13:18:25 ===
+
+=== unet_raw seed 0 (attempt 1) 13:18:28 ===
+run unet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 20.0s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+resumed from epoch 3, best 0.7429
+ep   3 loss 0.3456 val mIoU_fg 0.7156 (sclera 0.6017, iris 0.8295) lr 1.0e-04 67s 126 img/s mem 4261MiB util 97% temp 63C clk 2589
+ep   4 loss 0.2682 val mIoU_fg 0.7608 (sclera 0.6918, iris 0.8298) lr 1.0e-04 57s 145 img/s mem 1517MiB util 92% temp 68C clk 2580
+ep   5 loss 0.2022 val mIoU_fg 0.7789 (sclera 0.7002, iris 0.8583) lr 1.0e-04 57s 146 img/s mem 1517MiB util 95% temp 73C clk 2580
+ep   6 loss 0.1463 val mIoU_fg 0.7873 (sclera 0.7162, iris 0.8595) lr 1.0e-04 57s 145 img/s mem 1517MiB util 96% temp 75C clk 2580
+ep   7 loss 0.1041 val mIoU_fg 0.7940 (sclera 0.7268, iris 0.8620) lr 1.0e-04 61s 136 img/s mem 1517MiB util 97% temp 77C clk 2580
+ep   8 loss 0.0788 val mIoU_fg 0.7905 (sclera 0.7196, iris 0.8623) lr 1.0e-04 64s 130 img/s mem 1517MiB util 90% temp 77C clk 2566
+ep   9 loss 0.0663 val mIoU_fg 0.7936 (sclera 0.7224, iris 0.8661) lr 1.0e-04 66s 128 img/s mem 1517MiB util 68% temp 74C clk 2571
+ep  10 loss 0.0597 val mIoU_fg 0.7863 (sclera 0.7203, iris 0.8537) lr 1.0e-04 71s 115 img/s mem 1517MiB util 90% temp 74C clk 2580
+ep  11 loss 0.0555 val mIoU_fg 0.7978 (sclera 0.7300, iris 0.8664) lr 1.0e-04 61s 136 img/s mem 1517MiB util 96% temp 75C clk 2580
+ep  12 loss 0.0530 val mIoU_fg 0.7923 (sclera 0.7286, iris 0.8579) lr 1.0e-04 60s 137 img/s mem 1517MiB util 95% temp 76C clk 2580
+ep  13 loss 0.0514 val mIoU_fg 0.7991 (sclera 0.7314, iris 0.8676) lr 1.0e-04 57s 145 img/s mem 1517MiB util 97% temp 76C clk 2580
+ep  14 loss 0.0502 val mIoU_fg 0.7971 (sclera 0.7272, iris 0.8680) lr 1.0e-04 58s 144 img/s mem 1517MiB util 97% temp 77C clk 2580
+finished: best val mIoU_fg 0.7991
+
+=== unet_prep seed 0 (attempt 1) 13:31:27 ===
+run unet_prep seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_prep', 'model': 'unet', 'base': 16, 'preprocessed': True, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 29.4s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+resumed from epoch 8, best 0.7938
+ep   8 loss 0.0874 val mIoU_fg 0.7891 (sclera 0.7203, iris 0.8587) lr 1.0e-04 71s 120 img/s mem 4261MiB util 97% temp 69C clk 2580
+ep   9 loss 0.0729 val mIoU_fg 0.7902 (sclera 0.7193, iris 0.8621) lr 1.0e-04 60s 137 img/s mem 1517MiB util 97% temp 72C clk 2580
+ep  10 loss 0.0646 val mIoU_fg 0.7910 (sclera 0.7244, iris 0.8584) lr 1.0e-04 60s 137 img/s mem 1516MiB util 96% temp 74C clk 2580
+ep  11 loss 0.0587 val mIoU_fg 0.7963 (sclera 0.7275, iris 0.8656) lr 1.0e-04 60s 138 img/s mem 1516MiB util 97% temp 75C clk 2580
+ep  12 loss 0.0551 val mIoU_fg 0.7934 (sclera 0.7226, iris 0.8653) lr 1.0e-04 60s 138 img/s mem 1516MiB util 95% temp 75C clk 2580
+ep  13 loss 0.0531 val mIoU_fg 0.7978 (sclera 0.7291, iris 0.8674) lr 1.0e-04 60s 138 img/s mem 1516MiB util 96% temp 76C clk 2580
+ep  14 loss 0.0515 val mIoU_fg 0.7942 (sclera 0.7241, iris 0.8650) lr 1.0e-04 60s 138 img/s mem 1516MiB util 97% temp 75C clk 2580
+finished: best val mIoU_fg 0.7978
+
+=== attunet_raw seed 0 (attempt 1) 13:39:28 ===
+run attunet_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_raw', 'model': 'attunet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 25.4s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.98 M
+ep   0 loss 0.7916 val mIoU_fg 0.5215 (sclera 0.3494, iris 0.6945) lr 1.0e-04 91s 93 img/s mem 3750MiB util 99% temp 70C clk 2580
+ep   1 loss 0.5997 val mIoU_fg 0.7389 (sclera 0.6793, iris 0.7997) lr 1.0e-04 81s 103 img/s mem 1907MiB util 100% temp 74C clk 2580
+ep   2 loss 0.4671 val mIoU_fg 0.7401 (sclera 0.6542, iris 0.8260) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 75C clk 2580
+ep   3 loss 0.3722 val mIoU_fg 0.7199 (sclera 0.6408, iris 0.7995) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 76C clk 2580
+ep   4 loss 0.2890 val mIoU_fg 0.7580 (sclera 0.6906, iris 0.8253) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 75C clk 2580
+ep   5 loss 0.2107 val mIoU_fg 0.7810 (sclera 0.7078, iris 0.8554) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 76C clk 2580
+ep   6 loss 0.1415 val mIoU_fg 0.7875 (sclera 0.7187, iris 0.8576) lr 1.0e-04 81s 102 img/s mem 1907MiB util 99% temp 76C clk 2580
+ep   7 loss 0.0971 val mIoU_fg 0.7918 (sclera 0.7253, iris 0.8592) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 76C clk 2580
+ep   8 loss 0.0757 val mIoU_fg 0.7913 (sclera 0.7216, iris 0.8618) lr 1.0e-04 81s 103 img/s mem 1907MiB util 100% temp 77C clk 2566
+ep   9 loss 0.0650 val mIoU_fg 0.7938 (sclera 0.7242, iris 0.8646) lr 1.0e-04 82s 102 img/s mem 1907MiB util 98% temp 79C clk 2565
+ep  10 loss 0.0590 val mIoU_fg 0.7900 (sclera 0.7264, iris 0.8550) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 80C clk 2565
+ep  11 loss 0.0552 val mIoU_fg 0.7987 (sclera 0.7332, iris 0.8653) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 80C clk 2565
+ep  12 loss 0.0527 val mIoU_fg 0.7958 (sclera 0.7294, iris 0.8631) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 80C clk 2565
+ep  13 loss 0.0513 val mIoU_fg 0.7999 (sclera 0.7334, iris 0.8672) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 80C clk 2565
+ep  14 loss 0.0501 val mIoU_fg 0.7981 (sclera 0.7321, iris 0.8655) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 82C clk 2565
+finished: best val mIoU_fg 0.7999
+
+=== attunet_prep seed 0 (attempt 1) 14:00:36 ===
+run attunet_prep seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_prep', 'model': 'attunet', 'base': 16, 'preprocessed': True, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 28.4s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.98 M
+ep   0 loss 0.7894 val mIoU_fg 0.6501 (sclera 0.6306, iris 0.6700) lr 1.0e-04 91s 93 img/s mem 3750MiB util 99% temp 76C clk 2580
+ep   1 loss 0.6067 val mIoU_fg 0.7276 (sclera 0.6782, iris 0.7775) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 80C clk 2571
+ep   2 loss 0.4881 val mIoU_fg 0.7488 (sclera 0.6669, iris 0.8307) lr 1.0e-04 90s 94 img/s mem 1907MiB util 89% temp 80C clk 2566
+ep   3 loss 0.3852 val mIoU_fg 0.7098 (sclera 0.6479, iris 0.7718) lr 1.0e-04 96s 86 img/s mem 1907MiB util 99% temp 81C clk 2565
+ep   4 loss 0.3040 val mIoU_fg 0.7480 (sclera 0.6826, iris 0.8134) lr 1.0e-04 91s 92 img/s mem 1907MiB util 100% temp 82C clk 2565
+ep   5 loss 0.2263 val mIoU_fg 0.7818 (sclera 0.7099, iris 0.8544) lr 1.0e-04 93s 89 img/s mem 1907MiB util 99% temp 82C clk 2565
+ep   6 loss 0.1545 val mIoU_fg 0.7806 (sclera 0.7094, iris 0.8523) lr 1.0e-04 90s 92 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep   7 loss 0.1048 val mIoU_fg 0.7934 (sclera 0.7269, iris 0.8607) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 84C clk 2565
+ep   8 loss 0.0794 val mIoU_fg 0.7923 (sclera 0.7227, iris 0.8623) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep   9 loss 0.0670 val mIoU_fg 0.7922 (sclera 0.7210, iris 0.8646) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep  10 loss 0.0605 val mIoU_fg 0.7886 (sclera 0.7168, iris 0.8615) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep  11 loss 0.0563 val mIoU_fg 0.7970 (sclera 0.7295, iris 0.8652) lr 1.0e-04 82s 103 img/s mem 1907MiB util 100% temp 83C clk 2565
+ep  12 loss 0.0536 val mIoU_fg 0.7941 (sclera 0.7279, iris 0.8616) lr 1.0e-04 92s 92 img/s mem 1907MiB util 99% temp 82C clk 2565
+ep  13 loss 0.0522 val mIoU_fg 0.7986 (sclera 0.7313, iris 0.8666) lr 1.0e-04 94s 88 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep  14 loss 0.0509 val mIoU_fg 0.7979 (sclera 0.7298, iris 0.8669) lr 1.0e-04 88s 95 img/s mem 1907MiB util 99% temp 84C clk 2565
+finished: best val mIoU_fg 0.7986
+
+=== resunet34_raw seed 0 (attempt 1) 14:23:28 ===
+run resunet34_raw seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'resunet34_raw', 'model': 'resunet34', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 39.6s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 24.44 M
+ep   0 loss 0.2168 val mIoU_fg 0.7856 (sclera 0.7191, iris 0.8525) lr 1.0e-04 128s 66 img/s mem 3604MiB util 90% temp 74C clk 2572
+ep   1 loss 0.0638 val mIoU_fg 0.7950 (sclera 0.7322, iris 0.8579) lr 1.0e-04 97s 85 img/s mem 2029MiB util 99% temp 80C clk 2570
+ep   2 loss 0.0524 val mIoU_fg 0.7976 (sclera 0.7290, iris 0.8672) lr 1.0e-04 97s 85 img/s mem 2025MiB util 100% temp 82C clk 2565
+ep   3 loss 0.0491 val mIoU_fg 0.7935 (sclera 0.7306, iris 0.8566) lr 1.0e-04 95s 87 img/s mem 2025MiB util 99% temp 82C clk 2566
+ep   4 loss 0.0476 val mIoU_fg 0.7956 (sclera 0.7374, iris 0.8545) lr 1.0e-04 91s 91 img/s mem 2025MiB util 99% temp 82C clk 2565
+ep   5 loss 0.0464 val mIoU_fg 0.7995 (sclera 0.7359, iris 0.8635) lr 1.0e-04 91s 91 img/s mem 2025MiB util 100% temp 81C clk 2565
+ep   6 loss 0.0459 val mIoU_fg 0.8048 (sclera 0.7411, iris 0.8691) lr 1.0e-04 94s 88 img/s mem 2025MiB util 99% temp 82C clk 2565
+ep   7 loss 0.0452 val mIoU_fg 0.8040 (sclera 0.7421, iris 0.8667) lr 1.0e-04 91s 92 img/s mem 2025MiB util 100% temp 81C clk 2565
+ep   8 loss 0.0446 val mIoU_fg 0.8074 (sclera 0.7433, iris 0.8721) lr 1.0e-04 97s 86 img/s mem 2025MiB util 99% temp 81C clk 2565
+ep   9 loss 0.0439 val mIoU_fg 0.8027 (sclera 0.7368, iris 0.8692) lr 1.0e-04 96s 86 img/s mem 2025MiB util 100% temp 82C clk 2565
+ep  10 loss 0.0437 val mIoU_fg 0.7963 (sclera 0.7320, iris 0.8614) lr 1.0e-04 91s 91 img/s mem 2025MiB util 99% temp 81C clk 2565
+ep  11 loss 0.0430 val mIoU_fg 0.8052 (sclera 0.7383, iris 0.8730) lr 1.0e-04 91s 91 img/s mem 2025MiB util 99% temp 81C clk 2565
+ep  12 loss 0.0427 val mIoU_fg 0.8012 (sclera 0.7380, iris 0.8654) lr 1.0e-04 91s 91 img/s mem 2025MiB util 100% temp 80C clk 2565
+ep  13 loss 0.0425 val mIoU_fg 0.8065 (sclera 0.7411, iris 0.8727) lr 1.0e-04 91s 91 img/s mem 2025MiB util 100% temp 81C clk 2565
+ep  14 loss 0.0421 val mIoU_fg 0.8059 (sclera 0.7397, iris 0.8725) lr 5.0e-05 91s 91 img/s mem 2025MiB util 99% temp 80C clk 2565
+finished: best val mIoU_fg 0.8074
+
+=== unet_raw seed 1 (attempt 1) 14:49:33 ===
+run unet_raw seed 1
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_raw', 'model': 'unet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 27.4s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+ep   0 loss 0.7156 val mIoU_fg 0.7330 (sclera 0.6390, iris 0.8280) lr 1.0e-04 108s 84 img/s mem 4256MiB util 68% temp 69C clk 2400
+ep   1 loss 0.5260 val mIoU_fg 0.7492 (sclera 0.6740, iris 0.8248) lr 1.0e-04 102s 86 img/s mem 1509MiB util 68% temp 72C clk 2336
+ep   2 loss 0.3925 val mIoU_fg 0.7400 (sclera 0.6535, iris 0.8265) lr 1.0e-04 115s 75 img/s mem 1508MiB util 69% temp 72C clk 2308
+ep   3 loss 0.2830 val mIoU_fg 0.7603 (sclera 0.6701, iris 0.8516) lr 1.0e-04 81s 101 img/s mem 1508MiB util 78% temp 74C clk 2292
+ep   4 loss 0.1935 val mIoU_fg 0.7814 (sclera 0.7071, iris 0.8562) lr 1.0e-04 100s 88 img/s mem 1508MiB util 74% temp 73C clk 2248
+ep   5 loss 0.1282 val mIoU_fg 0.7817 (sclera 0.7060, iris 0.8578) lr 1.0e-04 95s 89 img/s mem 1508MiB util 81% temp 74C clk 2259
+ep   6 loss 0.0902 val mIoU_fg 0.7882 (sclera 0.7208, iris 0.8560) lr 1.0e-04 126s 68 img/s mem 1508MiB util 61% temp 73C clk 2342
+ep   7 loss 0.0712 val mIoU_fg 0.7949 (sclera 0.7261, iris 0.8644) lr 1.0e-04 75s 111 img/s mem 1508MiB util 99% temp 75C clk 2180
+ep   8 loss 0.0620 val mIoU_fg 0.7969 (sclera 0.7289, iris 0.8657) lr 1.0e-04 76s 110 img/s mem 1508MiB util 95% temp 74C clk 2176
+ep   9 loss 0.0573 val mIoU_fg 0.7969 (sclera 0.7303, iris 0.8644) lr 1.0e-04 73s 114 img/s mem 1508MiB util 98% temp 76C clk 2296
+ep  10 loss 0.0541 val mIoU_fg 0.7912 (sclera 0.7257, iris 0.8575) lr 1.0e-04 72s 116 img/s mem 1508MiB util 98% temp 76C clk 2235
+ep  11 loss 0.0522 val mIoU_fg 0.7985 (sclera 0.7318, iris 0.8659) lr 1.0e-04 79s 105 img/s mem 1508MiB util 98% temp 74C clk 2162
+ep  12 loss 0.0508 val mIoU_fg 0.7990 (sclera 0.7339, iris 0.8649) lr 1.0e-04 87s 95 img/s mem 1508MiB util 99% temp 76C clk 2319
+ep  13 loss 0.0498 val mIoU_fg 0.7965 (sclera 0.7328, iris 0.8610) lr 1.0e-04 78s 107 img/s mem 1508MiB util 98% temp 76C clk 2206
+ep  14 loss 0.0492 val mIoU_fg 0.7996 (sclera 0.7323, iris 0.8678) lr 1.0e-04 151s 56 img/s mem 1508MiB util 89% temp 74C clk 2244
+finished: best val mIoU_fg 0.7996
+
+=== unet_prep seed 1 (attempt 1) 15:15:05 ===
+run unet_prep seed 1
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'unet_prep', 'model': 'unet', 'base': 16, 'preprocessed': True, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 49.2s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.94 M
+ep   0 loss 0.7119 val mIoU_fg 0.7265 (sclera 0.6272, iris 0.8269) lr 1.0e-04 109s 78 img/s mem 4256MiB util 90% temp 72C clk 2290
+ep   1 loss 0.5256 val mIoU_fg 0.7580 (sclera 0.6846, iris 0.8318) lr 1.0e-04 74s 112 img/s mem 1509MiB util 97% temp 74C clk 2170
+ep   2 loss 0.4056 val mIoU_fg 0.7407 (sclera 0.6644, iris 0.8170) lr 1.0e-04 73s 114 img/s mem 1508MiB util 99% temp 74C clk 2140
+ep   3 loss 0.3087 val mIoU_fg 0.7661 (sclera 0.6836, iris 0.8490) lr 1.0e-04 74s 113 img/s mem 1508MiB util 97% temp 73C clk 2170
+ep   4 loss 0.2203 val mIoU_fg 0.7798 (sclera 0.7033, iris 0.8568) lr 1.0e-04 74s 112 img/s mem 1508MiB util 98% temp 74C clk 2202
+ep   5 loss 0.1440 val mIoU_fg 0.7770 (sclera 0.7024, iris 0.8521) lr 1.0e-04 86s 101 img/s mem 1508MiB util 99% temp 74C clk 2128
+ep   6 loss 0.1006 val mIoU_fg 0.7900 (sclera 0.7224, iris 0.8583) lr 1.0e-04 389s 20 img/s mem 1508MiB util 89% temp 64C clk 1462
+ep   7 loss 0.0783 val mIoU_fg 0.7943 (sclera 0.7249, iris 0.8645) lr 1.0e-04 64s 130 img/s mem 1508MiB util 99% temp 75C clk 2490
+ep   8 loss 0.0667 val mIoU_fg 0.7950 (sclera 0.7250, iris 0.8649) lr 1.0e-04 62s 133 img/s mem 1508MiB util 100% temp 76C clk 2490
+ep   9 loss 0.0603 val mIoU_fg 0.7954 (sclera 0.7284, iris 0.8629) lr 1.0e-04 62s 133 img/s mem 1508MiB util 99% temp 76C clk 2490
+ep  10 loss 0.0563 val mIoU_fg 0.7913 (sclera 0.7218, iris 0.8616) lr 1.0e-04 63s 133 img/s mem 1508MiB util 99% temp 83C clk 2445
+ep  11 loss 0.0538 val mIoU_fg 0.7951 (sclera 0.7283, iris 0.8626) lr 1.0e-04 66s 125 img/s mem 1508MiB util 99% temp 86C clk 2194
+ep  12 loss 0.0521 val mIoU_fg 0.7963 (sclera 0.7295, iris 0.8635) lr 1.0e-04 69s 120 img/s mem 1508MiB util 99% temp 86C clk 2114
+ep  13 loss 0.0508 val mIoU_fg 0.7955 (sclera 0.7266, iris 0.8651) lr 1.0e-04 68s 121 img/s mem 1508MiB util 99% temp 87C clk 2070
+ep  14 loss 0.0500 val mIoU_fg 0.7954 (sclera 0.7267, iris 0.8648) lr 1.0e-04 69s 121 img/s mem 1508MiB util 99% temp 87C clk 2070
+finished: best val mIoU_fg 0.7963
+
+=== attunet_raw seed 1 (attempt 1) 15:39:45 ===
+run attunet_raw seed 1
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_raw', 'model': 'attunet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 25.7s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.98 M
+ep   0 loss 0.5792 val mIoU_fg 0.7441 (sclera 0.6670, iris 0.8214) lr 1.0e-04 107s 80 img/s mem 3750MiB util 99% temp 87C clk 2211
+ep   1 loss 0.4213 val mIoU_fg 0.7586 (sclera 0.6818, iris 0.8354) lr 1.0e-04 94s 88 img/s mem 1907MiB util 100% temp 87C clk 2206
+ep   2 loss 0.3195 val mIoU_fg 0.7529 (sclera 0.6655, iris 0.8403) lr 1.0e-04 87s 95 img/s mem 1907MiB util 99% temp 86C clk 2480
+ep   3 loss 0.2267 val mIoU_fg 0.7775 (sclera 0.7017, iris 0.8542) lr 1.0e-04 83s 101 img/s mem 1907MiB util 99% temp 86C clk 2508
+ep   4 loss 0.1442 val mIoU_fg 0.7882 (sclera 0.7180, iris 0.8590) lr 1.0e-04 82s 101 img/s mem 1907MiB util 99% temp 86C clk 2535
+ep   5 loss 0.0977 val mIoU_fg 0.7843 (sclera 0.7103, iris 0.8587) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+ep   6 loss 0.0753 val mIoU_fg 0.7923 (sclera 0.7246, iris 0.8604) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+ep   7 loss 0.0643 val mIoU_fg 0.7975 (sclera 0.7322, iris 0.8636) lr 1.0e-04 83s 101 img/s mem 1907MiB util 99% temp 86C clk 2559
+ep   8 loss 0.0586 val mIoU_fg 0.7981 (sclera 0.7315, iris 0.8655) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2556
+ep   9 loss 0.0552 val mIoU_fg 0.7974 (sclera 0.7314, iris 0.8641) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+ep  10 loss 0.0529 val mIoU_fg 0.7922 (sclera 0.7268, iris 0.8583) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+ep  11 loss 0.0513 val mIoU_fg 0.7980 (sclera 0.7328, iris 0.8640) lr 1.0e-04 82s 102 img/s mem 1907MiB util 99% temp 86C clk 2565
+=== queue restarted after memory stop 16:06:01 ===
+
+=== attunet_raw seed 1 (attempt 1) 16:06:05 ===
+run attunet_raw seed 1
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_raw', 'model': 'attunet', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 17.0s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.98 M
+resumed from epoch 12, best 0.7981
+ep  12 loss 0.0503 val mIoU_fg 0.7983 (sclera 0.7327, iris 0.8646) lr 1.0e-04 129s 67 img/s mem 4271MiB util 94% temp 67C clk 2378
+ep  13 loss 0.0492 val mIoU_fg 0.8005 (sclera 0.7350, iris 0.8669) lr 1.0e-04 124s 67 img/s mem 1916MiB util 97% temp 73C clk 2322
+ep  14 loss 0.0487 val mIoU_fg 0.8004 (sclera 0.7330, iris 0.8681) lr 1.0e-04 129s 65 img/s mem 1916MiB util 87% temp 75C clk 2355
+finished: best val mIoU_fg 0.8005
+
+=== attunet_prep seed 1 (attempt 1) 16:12:54 ===
+run attunet_prep seed 1
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_prep', 'model': 'attunet', 'base': 16, 'preprocessed': True, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 17.8s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 1.98 M
+ep   0 loss 0.5843 val mIoU_fg 0.7341 (sclera 0.6498, iris 0.8193) lr 1.0e-04 141s 60 img/s mem 3750MiB util 98% temp 75C clk 2349
+ep   1 loss 0.4209 val mIoU_fg 0.7577 (sclera 0.6720, iris 0.8435) lr 1.0e-04 104s 80 img/s mem 1908MiB util 99% temp 75C clk 2254
+ep   2 loss 0.3117 val mIoU_fg 0.7575 (sclera 0.6704, iris 0.8447) lr 1.0e-04 117s 71 img/s mem 1908MiB util 98% temp 75C clk 2248
+ep   3 loss 0.2185 val mIoU_fg 0.7793 (sclera 0.7069, iris 0.8521) lr 1.0e-04 118s 71 img/s mem 1908MiB util 98% temp 73C clk 2168
+ep   4 loss 0.1438 val mIoU_fg 0.7876 (sclera 0.7162, iris 0.8592) lr 1.0e-04 120s 69 img/s mem 1908MiB util 98% temp 74C clk 2156
+ep   5 loss 0.0972 val mIoU_fg 0.7810 (sclera 0.7086, iris 0.8538) lr 1.0e-04 425s 19 img/s mem 1908MiB util 100% temp 72C clk 2008
+ep   6 loss 0.0758 val mIoU_fg 0.7927 (sclera 0.7256, iris 0.8606) lr 1.0e-04 97s 86 img/s mem 1908MiB util 98% temp 83C clk 2416
+ep   7 loss 0.0652 val mIoU_fg 0.7921 (sclera 0.7237, iris 0.8613) lr 1.0e-04 99s 84 img/s mem 1908MiB util 99% temp 86C clk 2139
+ep   8 loss 0.0593 val mIoU_fg 0.7941 (sclera 0.7246, iris 0.8643) lr 1.0e-04 100s 83 img/s mem 1908MiB util 99% temp 86C clk 2070
+ep   9 loss 0.0559 val mIoU_fg 0.7936 (sclera 0.7291, iris 0.8590) lr 1.0e-04 100s 84 img/s mem 1908MiB util 99% temp 88C clk 2070
+ep  10 loss 0.0535 val mIoU_fg 0.7907 (sclera 0.7216, iris 0.8607) lr 1.0e-04 106s 78 img/s mem 1908MiB util 99% temp 88C clk 2044
+ep  11 loss 0.0521 val mIoU_fg 0.7980 (sclera 0.7305, iris 0.8663) lr 1.0e-04 101s 83 img/s mem 1908MiB util 100% temp 88C clk 2004
+ep  12 loss 0.0508 val mIoU_fg 0.7957 (sclera 0.7296, iris 0.8625) lr 1.0e-04 95s 87 img/s mem 1908MiB util 99% temp 88C clk 2042
+ep  13 loss 0.0498 val mIoU_fg 0.7998 (sclera 0.7328, iris 0.8675) lr 1.0e-04 91s 91 img/s mem 1908MiB util 100% temp 87C clk 2427
+ep  14 loss 0.0494 val mIoU_fg 0.7961 (sclera 0.7254, iris 0.8675) lr 1.0e-04 84s 99 img/s mem 1908MiB util 99% temp 87C clk 2482
+finished: best val mIoU_fg 0.7998
+
+=== resunet34_raw seed 1 (attempt 1) 16:45:09 ===
+run resunet34_raw seed 1
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'resunet34_raw', 'model': 'resunet34', 'base': 16, 'preprocessed': False, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+data loaded in 27.4s: train (7754, 288, 416, 3), val (1704, 288, 416, 3)
+params: 24.44 M
+ep   0 loss 0.3519 val mIoU_fg 0.7783 (sclera 0.7088, iris 0.8478) lr 1.0e-04 101s 83 img/s mem 3604MiB util 99% temp 83C clk 2564
+ep   1 loss 0.0847 val mIoU_fg 0.7956 (sclera 0.7272, iris 0.8645) lr 1.0e-04 95s 88 img/s mem 2029MiB util 100% temp 86C clk 2530
+ep   2 loss 0.0568 val mIoU_fg 0.7963 (sclera 0.7243, iris 0.8689) lr 1.0e-04 93s 89 img/s mem 2025MiB util 99% temp 86C clk 2512
+ep   3 loss 0.0506 val mIoU_fg 0.8018 (sclera 0.7357, iris 0.8683) lr 1.0e-04 95s 88 img/s mem 2025MiB util 99% temp 86C clk 2524
+ep   4 loss 0.0482 val mIoU_fg 0.8037 (sclera 0.7395, iris 0.8690) lr 1.0e-04 97s 86 img/s mem 2025MiB util 99% temp 86C clk 2534
+ep   5 loss 0.0470 val mIoU_fg 0.7954 (sclera 0.7266, iris 0.8648) lr 1.0e-04 112s 74 img/s mem 2025MiB util 99% temp 86C clk 2560
+ep   6 loss 0.0461 val mIoU_fg 0.8012 (sclera 0.7336, iris 0.8697) lr 1.0e-04 114s 73 img/s mem 2025MiB util 99% temp 85C clk 2565
+ep   7 loss 0.0453 val mIoU_fg 0.8069 (sclera 0.7422, iris 0.8722) lr 1.0e-04 114s 73 img/s mem 2025MiB util 99% temp 85C clk 2562
+ep   8 loss 0.0447 val mIoU_fg 0.8048 (sclera 0.7402, iris 0.8706) lr 1.0e-04 113s 73 img/s mem 2025MiB util 99% temp 85C clk 2565
+ep   9 loss 0.0441 val mIoU_fg 0.8022 (sclera 0.7374, iris 0.8679) lr 1.0e-04 109s 77 img/s mem 2025MiB util 100% temp 85C clk 2559
+ep  10 loss 0.0438 val mIoU_fg 0.7987 (sclera 0.7365, iris 0.8617) lr 1.0e-04 99s 84 img/s mem 2025MiB util 100% temp 86C clk 2565
+ep  11 loss 0.0434 val mIoU_fg 0.8037 (sclera 0.7388, iris 0.8700) lr 1.0e-04 112s 74 img/s mem 2025MiB util 100% temp 84C clk 2565
+ep  12 loss 0.0428 val mIoU_fg 0.8007 (sclera 0.7372, iris 0.8651) lr 1.0e-04 111s 75 img/s mem 2025MiB util 99% temp 84C clk 2550
+ep  13 loss 0.0424 val mIoU_fg 0.8061 (sclera 0.7409, iris 0.8721) lr 5.0e-05 98s 85 img/s mem 2025MiB util 100% temp 86C clk 2540
+ep  14 loss 0.0407 val mIoU_fg 0.8044 (sclera 0.7386, iris 0.8713) lr 5.0e-05 98s 85 img/s mem 2025MiB util 99% temp 86C clk 2565
+finished: best val mIoU_fg 0.8069

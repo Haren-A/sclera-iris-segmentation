@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-12-08T06:44:20.366686+00:00",
+  "stages": [
+    {
+      "script": "evaluate_robustness",
+      "args": [
+        "--stage",
+        "validation"
+      ],
+      "status": "passed"
+    },
+    {
+      "script": "evaluate_robustness",
+      "args": [
+        "--stage",
+        "holdout"
+      ],
+      "status": "passed"
+    },
+    {
+      "script": "audit_quality_gate",
+      "args": [
+        "--checkpoint",
+        "runs/robustness_20261208/mixed/seed0/best.pt",
+        "--out",
+        "C:\\Users\\Haren A\\OneDrive\\Desktop\\cv_pro\\results\\robustness_20261208\\candidate_quality"
+      ],
+      "status": "passed"
+    },
+    {
+      "script": "review_robustness_closeup",
+      "args": [],
+      "status": "passed"
+    }
+  ],
+  "status": "complete_baseline_retained",
+  "baseline_selector_sha256": "0488aca727132758df8744c1d8f6463a6b7498e2583fb25d07077342cdf4f858",
+  "finished_utc": "2026-12-08T06:50:29.917938+00:00",
+  "visual_review_completed_utc": "2026-12-08T11:02:48.149677+00:00",
+  "visual_review": "closeup_review/visual_review.json",
+  "final_evidence_check": "final_evidence_check.json",
+  "regression_tests": {
+    "passed": 53,
+    "seconds": 48.12,
+    "evidence": "final_tests.txt"
+  },
+  "decision": "Complete the experiment as evidence of improved framing robustness. Retain the baseline default app checkpoint; do not present the candidate as a resolved arbitrary-upload redness measurement system. New subject-separated real-camera evaluation and validated rejection remain future work."
+}

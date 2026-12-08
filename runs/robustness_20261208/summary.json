@@ -1,0 +1,214 @@
+[
+  {
+    "mode": "mixed",
+    "seed": 0,
+    "epochs_completed": 8,
+    "best_epoch": 7,
+    "baseline": {
+      "native": {
+        "miou_fg": 0.8074281175413617,
+        "iou_sclera": 0.743304239078854,
+        "iou_iris": 0.8721333717132762,
+        "mdice_fg": 0.8786412034991452
+      },
+      "close": {
+        "miou_fg": 0.0689543523382992,
+        "iou_sclera": 0.07129282242081178,
+        "iou_iris": 0.06720562149423674,
+        "mdice_fg": 0.11376041652725896
+      },
+      "medium": {
+        "miou_fg": 0.717733221265392,
+        "iou_sclera": 0.6696523743224607,
+        "iou_iris": 0.7691008238658696,
+        "mdice_fg": 0.8108167915994563
+      }
+    },
+    "selected_validation": {
+      "native": {
+        "miou_fg": 0.8075617232926067,
+        "iou_sclera": 0.7449674856734846,
+        "iou_iris": 0.8704523680810082,
+        "mdice_fg": 0.878732204734549
+      },
+      "close": {
+        "miou_fg": 0.8239898749861837,
+        "iou_sclera": 0.7719457514863194,
+        "iou_iris": 0.8792092169398306,
+        "mdice_fg": 0.8912635343124393
+      },
+      "medium": {
+        "miou_fg": 0.8097906834559678,
+        "iou_sclera": 0.7427600665900568,
+        "iou_iris": 0.8803589167447938,
+        "mdice_fg": 0.8806106634263312
+      }
+    },
+    "stress_gain": 0.42354649241923015,
+    "native_floor_met": true,
+    "stress_gain_requirement_met": true,
+    "budget_reached": false,
+    "elapsed_seconds_this_invocation": 908.7500000000001,
+    "checkpoint": "runs\\robustness_20261208\\mixed\\seed0\\best.pt",
+    "smoke_only": false
+  },
+  {
+    "mode": "native",
+    "seed": 0,
+    "epochs_completed": 8,
+    "best_epoch": 1,
+    "baseline": {
+      "native": {
+        "miou_fg": 0.8074221807583067,
+        "iou_sclera": 0.743299107414439,
+        "iou_iris": 0.872126970116518,
+        "mdice_fg": 0.878637974699072
+      },
+      "close": {
+        "miou_fg": 0.06894621569070512,
+        "iou_sclera": 0.07127809613261199,
+        "iou_iris": 0.06720400464477976,
+        "mdice_fg": 0.11373630807147539
+      },
+      "medium": {
+        "miou_fg": 0.7177660852410628,
+        "iou_sclera": 0.6697528938331586,
+        "iou_iris": 0.7690658829865161,
+        "mdice_fg": 0.8108509947855953
+      }
+    },
+    "selected_validation": {
+      "native": {
+        "miou_fg": 0.8073952974526962,
+        "iou_sclera": 0.7435395206585199,
+        "iou_iris": 0.8719292941024153,
+        "mdice_fg": 0.8785010995094483
+      },
+      "close": {
+        "miou_fg": 0.09446757904731916,
+        "iou_sclera": 0.05792462212152999,
+        "iou_iris": 0.13172367360363973,
+        "mdice_fg": 0.15348394893296807
+      },
+      "medium": {
+        "miou_fg": 0.726050812821419,
+        "iou_sclera": 0.6758695512894721,
+        "iou_iris": 0.7818852917991105,
+        "mdice_fg": 0.8150241071277604
+      }
+    },
+    "stress_gain": 0.016903045468485145,
+    "native_floor_met": true,
+    "stress_gain_requirement_met": false,
+    "budget_reached": false,
+    "elapsed_seconds_this_invocation": 968.1879999999999,
+    "checkpoint": "runs\\robustness_20261208\\native\\seed0\\best.pt",
+    "smoke_only": false
+  },
+  {
+    "mode": "mixed",
+    "seed": 1,
+    "epochs_completed": 8,
+    "best_epoch": 8,
+    "baseline": {
+      "native": {
+        "miou_fg": 0.8068934942149318,
+        "iou_sclera": 0.7421890783787983,
+        "iou_iris": 0.8721813530983705,
+        "mdice_fg": 0.8783958117720351
+      },
+      "close": {
+        "miou_fg": 0.06369704611384913,
+        "iou_sclera": 0.03269571965375263,
+        "iou_iris": 0.09524512833457952,
+        "mdice_fg": 0.10176933846323266
+      },
+      "medium": {
+        "miou_fg": 0.7091090737767899,
+        "iou_sclera": 0.6247295169215882,
+        "iou_iris": 0.7995514765948141,
+        "mdice_fg": 0.7962476816820171
+      }
+    },
+    "selected_validation": {
+      "native": {
+        "miou_fg": 0.8072813882235248,
+        "iou_sclera": 0.7422711001551243,
+        "iou_iris": 0.8726316190715396,
+        "mdice_fg": 0.8788040413909416
+      },
+      "close": {
+        "miou_fg": 0.8142403235032533,
+        "iou_sclera": 0.75606392266135,
+        "iou_iris": 0.8754741831943421,
+        "mdice_fg": 0.8852253168238968
+      },
+      "medium": {
+        "miou_fg": 0.809926309061743,
+        "iou_sclera": 0.7432724017547372,
+        "iou_iris": 0.8765802163687487,
+        "mdice_fg": 0.8808849762746788
+      }
+    },
+    "stress_gain": 0.42568025633717854,
+    "native_floor_met": true,
+    "stress_gain_requirement_met": true,
+    "budget_reached": false,
+    "elapsed_seconds_this_invocation": 1036.094,
+    "checkpoint": "runs\\robustness_20261208\\mixed\\seed1\\best.pt",
+    "smoke_only": false
+  },
+  {
+    "mode": "native",
+    "seed": 1,
+    "epochs_completed": 8,
+    "best_epoch": 6,
+    "baseline": {
+      "native": {
+        "miou_fg": 0.8068934942149318,
+        "iou_sclera": 0.7421890783787983,
+        "iou_iris": 0.8721813530983705,
+        "mdice_fg": 0.8783958117720351
+      },
+      "close": {
+        "miou_fg": 0.06369704611384913,
+        "iou_sclera": 0.03269571965375263,
+        "iou_iris": 0.09524512833457952,
+        "mdice_fg": 0.10176933846323266
+      },
+      "medium": {
+        "miou_fg": 0.7091090737767899,
+        "iou_sclera": 0.6247295169215882,
+        "iou_iris": 0.7995514765948141,
+        "mdice_fg": 0.7962476816820171
+      }
+    },
+    "selected_validation": {
+      "native": {
+        "miou_fg": 0.8077817354552538,
+        "iou_sclera": 0.7430582020425668,
+        "iou_iris": 0.8734188170249174,
+        "mdice_fg": 0.8787913969001563
+      },
+      "close": {
+        "miou_fg": 0.15626763454390954,
+        "iou_sclera": 0.10400691606581566,
+        "iou_iris": 0.2097705865166556,
+        "mdice_fg": 0.23559849514299178
+      },
+      "medium": {
+        "miou_fg": 0.7410928203940681,
+        "iou_sclera": 0.6736502032394336,
+        "iou_iris": 0.8120055467227315,
+        "mdice_fg": 0.8288376275299871
+      }
+    },
+    "stress_gain": 0.0622771675236693,
+    "native_floor_met": true,
+    "stress_gain_requirement_met": true,
+    "budget_reached": false,
+    "elapsed_seconds_this_invocation": 965.9530000000004,
+    "checkpoint": "runs\\robustness_20261208\\native\\seed1\\best.pt",
+    "smoke_only": false
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "total": 1560,
+  "min_pixels": 100,
+  "scope": "Padding exclusion and minimum support; image-quality gating is not applied to these scientific comparisons.",
+  "sri": {
+    "valid": 1508,
+    "excluded": 52,
+    "r": 0.9413306660456766,
+    "mae": 0.004436852013167161,
+    "bias": -0.0014379093388004474,
+    "limits_of_agreement": [
+      -0.02381946189603583,
+      0.020943643218434935
+    ]
+  },
+  "a_star": {
+    "valid": 1508,
+    "excluded": 52,
+    "r": 0.96327570183638,
+    "mae": 0.5120539745431246,
+    "bias": -0.06744381727933407,
+    "limits_of_agreement": [
+      -2.131610446078355,
+      1.996722811519687
+    ]
+  },
+  "b_star": {
+    "valid": 1508,
+    "excluded": 52,
+    "r": 0.9701137531779294,
+    "mae": 0.5911239536386573,
+    "bias": -0.046486308091772836,
+    "limits_of_agreement": [
+      -2.8468537069864293,
+      2.7538810908028837
+    ]
+  },
+  "median_sri": {
+    "valid": 1508,
+    "excluded": 52,
+    "r": 0.9341131738800678,
+    "mae": 0.003380361730626554,
+    "bias": -0.0009180702000140781,
+    "limits_of_agreement": [
+      -0.02458153287421338,
+      0.022745392474185222
+    ]
+  }
+}

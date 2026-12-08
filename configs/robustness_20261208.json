@@ -1,0 +1,18 @@
+{
+  "experiment": "robustness_20261208",
+  "seeds": [0, 1],
+  "modes": ["mixed", "native"],
+  "epochs": 8,
+  "batch_size": 8,
+  "learning_rate": 0.00003,
+  "weight_decay": 0.0001,
+  "max_total_hours": 3,
+  "validation_images_per_subject_per_stress_view": 6,
+  "max_native_miou_drop": 0.005,
+  "min_stress_miou_gain": 0.05,
+  "training": "Warm-start each matched seed from its original ResNet34 checkpoint. Native control versus 50% native / 50% original-resolution eye crops; otherwise identical optimisation and GPU augmentation.",
+  "crop_distribution": "Context log-uniform 1.2..5.0 of annotated eye bounds; aspect uniform 1.0..1.8; centre jitter +/-4%. Labels locate training crops only.",
+  "validation": "All native validation images plus fixed subject-balanced close/medium panels. Close context=1.4 aspect=1.25; medium context=2.5 aspect=1.5. Checkpoint score=0.5*native mIoU+0.25*close mIoU+0.25*medium mIoU, prioritising the native-score floor.",
+  "selection": "Select using validation only. Require native-score floor and stress gain in both candidate seeds and compare with matched native controls. Expand to all validation stress images before deployment consideration.",
+  "exclusions": "No user photo, MASD image or UBIPr test image in training or checkpoint selection. Previously inspected test/MASD results remain exploratory, not fresh independent evidence. No clinical or universal correctness claim."
+}

@@ -1,0 +1,19 @@
+run attunet_prep seed 0
+device=cuda:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6.0 GiB), torch 2.5.1+cu121, CUDA 12.1
+amp dtype torch.bfloat16
+config {'name': 'attunet_prep', 'model': 'attunet', 'base': 16, 'preprocessed': True, 'epochs': 15, 'batch': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'plateau_patience': 5, 'early_stop_patience': 15}
+ep   0 loss 0.7894 val mIoU_fg 0.6501 (sclera 0.6306, iris 0.6700) lr 1.0e-04 91s 93 img/s mem 3750MiB util 99% temp 76C clk 2580
+ep   1 loss 0.6067 val mIoU_fg 0.7276 (sclera 0.6782, iris 0.7775) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 80C clk 2571
+ep   2 loss 0.4881 val mIoU_fg 0.7488 (sclera 0.6669, iris 0.8307) lr 1.0e-04 90s 94 img/s mem 1907MiB util 89% temp 80C clk 2566
+ep   3 loss 0.3852 val mIoU_fg 0.7098 (sclera 0.6479, iris 0.7718) lr 1.0e-04 96s 86 img/s mem 1907MiB util 99% temp 81C clk 2565
+ep   4 loss 0.3040 val mIoU_fg 0.7480 (sclera 0.6826, iris 0.8134) lr 1.0e-04 91s 92 img/s mem 1907MiB util 100% temp 82C clk 2565
+ep   5 loss 0.2263 val mIoU_fg 0.7818 (sclera 0.7099, iris 0.8544) lr 1.0e-04 93s 89 img/s mem 1907MiB util 99% temp 82C clk 2565
+ep   6 loss 0.1545 val mIoU_fg 0.7806 (sclera 0.7094, iris 0.8523) lr 1.0e-04 90s 92 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep   7 loss 0.1048 val mIoU_fg 0.7934 (sclera 0.7269, iris 0.8607) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 84C clk 2565
+ep   8 loss 0.0794 val mIoU_fg 0.7923 (sclera 0.7227, iris 0.8623) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep   9 loss 0.0670 val mIoU_fg 0.7922 (sclera 0.7210, iris 0.8646) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep  10 loss 0.0605 val mIoU_fg 0.7886 (sclera 0.7168, iris 0.8615) lr 1.0e-04 81s 103 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep  11 loss 0.0563 val mIoU_fg 0.7970 (sclera 0.7295, iris 0.8652) lr 1.0e-04 82s 103 img/s mem 1907MiB util 100% temp 83C clk 2565
+ep  12 loss 0.0536 val mIoU_fg 0.7941 (sclera 0.7279, iris 0.8616) lr 1.0e-04 92s 92 img/s mem 1907MiB util 99% temp 82C clk 2565
+ep  13 loss 0.0522 val mIoU_fg 0.7986 (sclera 0.7313, iris 0.8666) lr 1.0e-04 94s 88 img/s mem 1907MiB util 99% temp 83C clk 2565
+ep  14 loss 0.0509 val mIoU_fg 0.7979 (sclera 0.7298, iris 0.8669) lr 1.0e-04 88s 95 img/s mem 1907MiB util 99% temp 84C clk 2565

@@ -1,0 +1,17 @@
+{
+  "checkpoint": "runs/resunet34_raw/seed0/best.pt",
+  "checkpoint_sha256": "3993c56c9957789c5101e68517f88805aa6cfe548f145350d2db3fdb216826ba",
+  "datasets": [
+    "All UBIPr validation images",
+    "All existing usable MASD images"
+  ],
+  "frozen_rule": "Existing substantial iris components (>25% of largest) >=2 withholds colour.",
+  "diagnostic_cutoff": "Sclera IoU <0.5 is a reporting bin only; not an inference or deployment threshold.",
+  "scope": "Descriptive audit only. No threshold selection, retraining or checkpoint promotion.",
+  "limitations": [
+    "MASD was already inspected; it is not a fresh independent holdout.",
+    "Masks are supplied annotations, not clinical redness grades.",
+    "Passing engineering safeguards does not establish mask correctness.",
+    "Colour comparison uses resized originals, glare and padding exclusion, and minimum support."
+  ]
+}

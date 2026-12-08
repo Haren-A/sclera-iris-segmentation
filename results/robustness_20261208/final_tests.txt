@@ -1,0 +1,8 @@
+Executed 8 December 2026 from the project root:
+python -B -m pytest -q tests --tb=short -p no:cacheprovider --basetemp results/pytest_continue_20261208_01
+
+.....................................................                    [100%]
+53 passed in 48.12s
+Exit code: 0
+
+Subsequent changes concern evidence/report rendering and documentation only.
