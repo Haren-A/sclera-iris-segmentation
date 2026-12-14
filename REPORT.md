@@ -220,7 +220,7 @@ See `README.md` (one command per stage).
 
 ## 14. Independent audit and subsequent exploratory analyses
 
-The full audit is in [PROJECT_AUDIT.md](PROJECT_AUDIT.md), with numerical comparisons in [BASELINE_COMPARISON.md](BASELINE_COMPARISON.md) and executed checks in [FINAL_VERIFICATION.md](FINAL_VERIFICATION.md). Historical tables above remain unchanged.
+Numerical comparisons are in [BASELINE_COMPARISON.md](BASELINE_COMPARISON.md). Historical tables above remain unchanged.
 
 The selected checkpoint's test mIoU was reproduced to within 0.000036. The app now binds sample scores to the exact image, handles EXIF and oversized dimensions, excludes padding from measurements, reports insufficient support, and supports model/error/measurement comparisons. CPU inference and browser downloads were exercised.
 

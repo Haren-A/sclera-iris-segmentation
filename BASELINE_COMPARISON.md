@@ -9,7 +9,7 @@
 | Sclera IoU           |     0.7376 |               0.7376 | Same 2 seeds/checkpoints; no segmentation change |
 | Iris IoU             |     0.8643 |               0.8643 | Same 2 seeds/checkpoints; no segmentation change |
 
-The deployed seed-0 checkpoint has foreground mIoU 0.800592; this differs from the two-seed mean above. Full reproduction agrees within the tolerance recorded in FINAL_VERIFICATION.md. No checkpoint or historical result table was replaced.
+The deployed seed-0 checkpoint has foreground mIoU 0.800592; this differs from the two-seed mean above. Full reproduction agrees within tolerance. No checkpoint or historical result table was replaced.
 
 ## Exploratory framing intervention
 
